@@ -3,6 +3,7 @@
 exclude:
   - "**/*.min.js"
   - "**/vendor/**"
+  - ".claude/skills/**"
 
 # Rules or rule groups to turn off: ui, a11y, slop, sec, deps, or ids like "ui/default-font"
 disable: []
