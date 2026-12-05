@@ -1,6 +1,7 @@
 const http = require("http");
 const fs = require("fs");
 const path = require("path");
+const crypto = require("crypto");
 
 const PORT = process.env.PORT || 3000;
 const PUBLIC = path.join(__dirname, "public");
@@ -8,6 +9,32 @@ const PUBLIC = path.join(__dirname, "public");
 const DATA_DIR = process.env.DATA_DIR || path.join(__dirname, "data");
 // Passwort für die Liste der Anfragen (/api/anfragen?key=...). Ohne ADMIN_KEY ist die Liste gesperrt.
 const ADMIN_KEY = process.env.ADMIN_KEY || "";
+
+// Umbau-Modus: Besucher sehen nur umbau.html. Ausschalten mit MAINTENANCE=0.
+const MAINTENANCE = process.env.MAINTENANCE !== "0";
+// Vorschau für uns: einmal /?vorschau=<ADMIN_KEY> öffnen, dann zeigt dieser Browser 30 Tage die echte Seite.
+const PREVIEW_TOKEN = ADMIN_KEY ? crypto.createHash("sha256").update("vorschau:" + ADMIN_KEY).digest("hex") : "";
+// Was auch im Umbau-Modus öffentlich bleibt
+const OPEN_PATHS = ["/umbau.html", "/datenschutz.html", "/styles.css", "/main.js"];
+const OPEN_DIRS = ["/assets/", "/fonts/"];
+
+function hasPreview(req) {
+  if (!PREVIEW_TOKEN) return false;
+  const cookies = req.headers.cookie || "";
+  return cookies.split(";").some((c) => c.trim() === `vorschau=${PREVIEW_TOKEN}`);
+}
+
+function serveUmbau(res) {
+  fs.readFile(path.join(PUBLIC, "umbau.html"), (err, data) => {
+    if (err) {
+      res.writeHead(503, { "Content-Type": "text/plain; charset=utf-8" });
+      return res.end("Website im Umbau");
+    }
+    // 503 + Retry-After: Suchmaschinen merken sich die Umbau-Seite nicht als echte Startseite
+    res.writeHead(503, { "Content-Type": "text/html; charset=utf-8", "Retry-After": "86400", "Cache-Control": "no-store" });
+    res.end(data);
+  });
+}
 
 const TYPES = {
   ".html": "text/html; charset=utf-8",
@@ -89,6 +116,23 @@ http
     if (req.method === "POST" && url.pathname === "/api/anfrage") return handleAnfrage(req, res);
     if (req.method === "GET" && url.pathname === "/api/anfragen") return handleListe(req, res, url);
 
+    if (MAINTENANCE) {
+      const key = url.searchParams.get("vorschau");
+      if (key !== null) {
+        if (PREVIEW_TOKEN && key === ADMIN_KEY) {
+          res.writeHead(302, {
+            Location: "/",
+            "Set-Cookie": `vorschau=${PREVIEW_TOKEN}; Path=/; Max-Age=2592000; HttpOnly; Secure; SameSite=Lax`,
+          });
+        } else {
+          res.writeHead(302, { Location: "/" });
+        }
+        return res.end();
+      }
+      const open = OPEN_PATHS.includes(url.pathname) || OPEN_DIRS.some((d) => url.pathname.startsWith(d));
+      if (!open && !hasPreview(req)) return serveUmbau(res);
+    }
+
     let urlPath = decodeURIComponent(url.pathname);
     if (urlPath.endsWith("/")) urlPath += "index.html";
     const file = path.normalize(path.join(PUBLIC, urlPath));
@@ -105,4 +149,4 @@ http
       res.end(data);
     });
   })
-  .listen(PORT, () => console.log(`ThermoPartner läuft auf Port ${PORT}`));
+  .listen(PORT, () => console.log(`ThermoPartner läuft auf Port ${PORT}${MAINTENANCE ? " (Umbau-Modus)" : ""}`));
