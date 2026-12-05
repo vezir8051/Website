@@ -12,8 +12,10 @@ const ADMIN_KEY = process.env.ADMIN_KEY || "";
 
 // Umbau-Modus: Besucher sehen nur umbau.html. Ausschalten mit MAINTENANCE=0.
 const MAINTENANCE = process.env.MAINTENANCE !== "0";
-// Vorschau für uns: einmal /?vorschau=<ADMIN_KEY> öffnen, dann zeigt dieser Browser 30 Tage die echte Seite.
-const PREVIEW_TOKEN = ADMIN_KEY ? crypto.createHash("sha256").update("vorschau:" + ADMIN_KEY).digest("hex") : "";
+// Vorschau für uns: einmal /?vorschau=<PREVIEW_KEY> öffnen, dann zeigt dieser Browser 30 Tage die echte Seite.
+// Eigenes Passwort, damit der Vorschau-Link nicht auch die Anfragen-Liste öffnet. Ohne PREVIEW_KEY gilt ADMIN_KEY.
+const PREVIEW_KEY = process.env.PREVIEW_KEY || ADMIN_KEY;
+const PREVIEW_TOKEN = PREVIEW_KEY ? crypto.createHash("sha256").update("vorschau:" + PREVIEW_KEY).digest("hex") : "";
 // Was auch im Umbau-Modus öffentlich bleibt
 const OPEN_PATHS = ["/umbau.html", "/datenschutz.html", "/styles.css", "/main.js"];
 const OPEN_DIRS = ["/assets/", "/fonts/"];
@@ -119,7 +121,7 @@ http
     if (MAINTENANCE) {
       const key = url.searchParams.get("vorschau");
       if (key !== null) {
-        if (PREVIEW_TOKEN && key === ADMIN_KEY) {
+        if (PREVIEW_TOKEN && key === PREVIEW_KEY) {
           res.writeHead(302, {
             Location: "/",
             "Set-Cookie": `vorschau=${PREVIEW_TOKEN}; Path=/; Max-Age=2592000; HttpOnly; Secure; SameSite=Lax`,
