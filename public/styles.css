@@ -406,6 +406,18 @@ p { margin: 0; }
 .footer-cols a:hover { color: var(--white); }
 .footer-bottom { margin-top: 82px; font-size: 13.5px; color: rgba(255, 255, 255, .85); }
 
+/* ===== Datenschutz & Impressum ===== */
+.legal { padding: 150px 0 80px; }
+.legal-body { max-width: 760px; }
+.legal-updated { margin-top: 10px; color: var(--text-muted); font-size: 14.5px; }
+.legal h2 { margin-top: 48px; font-size: 28px; }
+.legal h3 { margin-top: 28px; font-size: 20px; }
+.legal p { margin-top: 12px; line-height: 1.65; }
+.legal p a { color: var(--blue); text-decoration: underline; }
+.legal-back { margin-top: 48px; }
+.legal + .site-footer { padding-top: 36px; }
+.legal + .site-footer .footer-bottom { margin-top: 0; }
+
 /* ===== Mobile ===== */
 @media (max-width: 960px) {
   .main-nav, .header-cta { display: none; }
