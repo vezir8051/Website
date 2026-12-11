@@ -17,7 +17,7 @@ const MAINTENANCE = process.env.MAINTENANCE !== "0";
 const PREVIEW_KEY = process.env.PREVIEW_KEY || ADMIN_KEY;
 const PREVIEW_TOKEN = PREVIEW_KEY ? crypto.createHash("sha256").update("vorschau:" + PREVIEW_KEY).digest("hex") : "";
 // Was auch im Umbau-Modus öffentlich bleibt
-const OPEN_PATHS = ["/umbau.html", "/datenschutz.html", "/styles.css", "/main.js"];
+const OPEN_PATHS = ["/umbau.html", "/datenschutz.html", "/styles.css", "/main.js", "/robots.txt", "/sitemap.xml"];
 const OPEN_DIRS = ["/assets/", "/fonts/"];
 
 function hasPreview(req) {
@@ -48,6 +48,8 @@ const TYPES = {
   ".svg": "image/svg+xml",
   ".ico": "image/x-icon",
   ".woff2": "font/woff2",
+  ".txt": "text/plain; charset=utf-8",
+  ".xml": "application/xml; charset=utf-8",
 };
 
 const FIELDS = ["name", "email", "telefon", "plz", "leistung", "wunschtermin", "liegenschaft", "nachricht"];
