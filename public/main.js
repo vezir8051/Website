@@ -1,13 +1,28 @@
-// Mobile-Menü
-const header = document.querySelector(".site-header");
+// Handy-Menü (fährt von unten hoch)
+const menu = document.getElementById("menu");
 const toggle = document.querySelector(".nav-toggle");
 const setMenu = (open) => {
-  header.classList.toggle("open", open);
+  menu.classList.toggle("open", open);
   toggle.setAttribute("aria-expanded", open);
+  toggle.querySelector("span").textContent = open ? "Schliessen" : "Menü";
+  if (open) menu.querySelector("nav a").focus();
 };
-toggle.addEventListener("click", () => setMenu(!header.classList.contains("open")));
-document.querySelectorAll(".main-nav a").forEach((a) => a.addEventListener("click", () => setMenu(false)));
-document.addEventListener("keydown", (e) => e.key === "Escape" && setMenu(false));
+toggle.addEventListener("click", () => setMenu(!menu.classList.contains("open")));
+menu.querySelectorAll("a, .menu-backdrop").forEach((el) => el.addEventListener("click", () => setMenu(false)));
+document.addEventListener("keydown", (e) => {
+  if (e.key === "Escape" && menu.classList.contains("open")) { setMenu(false); toggle.focus(); }
+});
+
+// Sanftes Einblenden beim Scrollen
+const reveals = document.querySelectorAll(".reveal");
+if ("IntersectionObserver" in window) {
+  const io = new IntersectionObserver((entries) => entries.forEach((en) => {
+    if (en.isIntersecting) { en.target.classList.add("in"); io.unobserve(en.target); }
+  }), { rootMargin: "0px 0px -8% 0px" });
+  reveals.forEach((el) => io.observe(el));
+} else {
+  reveals.forEach((el) => el.classList.add("in"));
+}
 
 const form = document.getElementById("anfrage-form");
 if (form) {
