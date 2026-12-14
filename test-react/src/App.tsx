@@ -91,30 +91,30 @@ function Hero() {
         </Shader>
       </div>
 
-      <header className="relative z-20 mx-auto w-full max-w-[1440px] p-2 sm:p-3">
-        <nav className="flex items-center justify-between rounded-full bg-white p-[5px]" aria-label="Hauptnavigation">
-          <div className="flex items-center gap-6">
-            <a href="#top" className="flex h-9 items-center rounded-full pl-3 sm:h-10" aria-label="ThermoPartner Startseite">
-              <img src="./logo.svg" alt="ThermoPartner" width="84" height="48" className="h-8 w-auto sm:h-9" />
+      <header className="relative z-20 mx-auto w-full max-w-[1440px] p-3 sm:p-4">
+        <nav className="flex items-center justify-between rounded-full bg-white p-2 sm:p-2.5" aria-label="Hauptnavigation">
+          <div className="flex items-center gap-10">
+            <a href="#top" className="flex h-12 items-center rounded-full pl-4 sm:h-14" aria-label="ThermoPartner Startseite">
+              <img src="./logo.svg" alt="ThermoPartner" width="98" height="56" className="h-11 w-auto sm:h-12" />
             </a>
-            <ul className="hidden items-center gap-6 md:flex">
+            <ul className="hidden items-center gap-8 md:flex">
               {NAV.map((l) => (
                 <li key={l.href}>
-                  <a href={l.href} className="text-[14px] text-gray-900 transition-colors duration-300 hover:text-gray-500">{l.label}</a>
+                  <a href={l.href} className="text-[16px] font-medium text-gray-900 transition-colors duration-300 hover:text-gray-500">{l.label}</a>
                 </li>
               ))}
             </ul>
           </div>
 
-          <div className="hidden items-center gap-5 md:flex">
-            <span className="hidden text-[13px] text-gray-600 lg:inline">Erreichbar Mo–Fr, 7–17 Uhr</span>
-            <span className="flex items-center gap-1.5 text-[13px] text-gray-600">
-              <Clock size={14} aria-hidden="true" /> {time} in Zürich
+          <div className="hidden items-center gap-6 md:flex">
+            <span className="hidden text-[15px] text-gray-600 lg:inline">Erreichbar Mo–Fr, 7–17 Uhr</span>
+            <span className="flex items-center gap-2 text-[15px] text-gray-600">
+              <Clock size={16} aria-hidden="true" /> {time} in Zürich
             </span>
-            <a href={TEL} className="group flex items-center gap-3 rounded-full bg-gray-900 py-2 pl-5 pr-2 text-[13px] font-medium text-white">
+            <a href={TEL} className="group flex items-center gap-3 rounded-full bg-gray-900 py-2.5 pl-6 pr-2.5 text-[15px] font-medium text-white">
               <RollText>Jetzt anrufen</RollText>
-              <span className="flex h-6 w-6 items-center justify-center rounded-full bg-white">
-                <ArrowRight size={14} className={`text-gray-900 transition-transform ${EASE} group-hover:-rotate-45`} aria-hidden="true" />
+              <span className="flex h-8 w-8 items-center justify-center rounded-full bg-white">
+                <ArrowRight size={16} className={`text-gray-900 transition-transform ${EASE} group-hover:-rotate-45`} aria-hidden="true" />
               </span>
             </a>
           </div>
@@ -124,7 +124,7 @@ function Hero() {
             onClick={() => setOpen(!open)}
             aria-expanded={open}
             aria-controls="mobile-menu"
-            className="flex items-center gap-2 rounded-full bg-gray-900 px-4 py-2 text-[13px] font-medium text-white md:hidden"
+            className="flex items-center gap-2 rounded-full bg-gray-900 px-5 py-3 text-[15px] font-medium text-white md:hidden"
           >
             {open ? <X size={16} aria-hidden="true" /> : <Menu size={16} aria-hidden="true" />}
             {open ? "Schliessen" : "Menü"}
