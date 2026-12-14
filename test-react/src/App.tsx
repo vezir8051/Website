@@ -12,12 +12,12 @@ const NAV = [
 ];
 
 const SERVICES = [
-  { title: "Heizungsreparatur", img: "/reparatur.webp", text: "Bei Störungen prüfen wir die Ursache, erklären die Reparaturmöglichkeiten und besprechen das weitere Vorgehen." },
-  { title: "Heizungswartung", img: "/wartung.webp", text: "Wir prüfen den Zustand Ihrer Heizung und besprechen die Wartungsarbeiten, die Ihre Anlage braucht." },
-  { title: "Heizungsservice", img: "/service.webp", text: "Wir begleiten Sie bei Fragen zum Betrieb und zur Betreuung Ihrer Heizungsanlage." },
-  { title: "Heizungsersatz", img: "/ersatz.webp", text: "Wir prüfen mit Ihnen die Möglichkeiten für einen Heizungsersatz und klären die nächsten Planungsschritte." },
-  { title: "Wärmepumpen", img: "/waermepumpe.webp", text: "Wir klären, welche Anforderungen eine Wärmepumpe an Ihre Liegenschaft stellt und welche Schritte sinnvoll sind." },
-  { title: "Heizungsnotfall", img: "/notfall.webp", text: "Heizung ausgefallen? Rufen Sie uns an. Wir besprechen die Dringlichkeit und wann wir bei Ihnen sein können." },
+  { title: "Heizungsreparatur", img: "./reparatur.webp", text: "Bei Störungen prüfen wir die Ursache, erklären die Reparaturmöglichkeiten und besprechen das weitere Vorgehen." },
+  { title: "Heizungswartung", img: "./wartung.webp", text: "Wir prüfen den Zustand Ihrer Heizung und besprechen die Wartungsarbeiten, die Ihre Anlage braucht." },
+  { title: "Heizungsservice", img: "./service.webp", text: "Wir begleiten Sie bei Fragen zum Betrieb und zur Betreuung Ihrer Heizungsanlage." },
+  { title: "Heizungsersatz", img: "./ersatz.webp", text: "Wir prüfen mit Ihnen die Möglichkeiten für einen Heizungsersatz und klären die nächsten Planungsschritte." },
+  { title: "Wärmepumpen", img: "./waermepumpe.webp", text: "Wir klären, welche Anforderungen eine Wärmepumpe an Ihre Liegenschaft stellt und welche Schritte sinnvoll sind." },
+  { title: "Heizungsnotfall", img: "./notfall.webp", text: "Heizung ausgefallen? Rufen Sie uns an. Wir besprechen die Dringlichkeit und wann wir bei Ihnen sein können." },
 ];
 
 function useZurichTime() {
@@ -81,7 +81,7 @@ function Hero() {
   }, [open]);
 
   return (
-    <section className="relative flex min-h-[100svh] flex-col bg-[#EFEFEF]">
+    <section id="top" className="relative flex min-h-[100svh] flex-col bg-[#EFEFEF]">
       <div className="pointer-events-none absolute inset-0 z-10" aria-hidden="true">
         <Shader className="h-full w-full">
           <Swirl colorA="#ffffff" colorB="#f0f0f0" detail={1.7} />
@@ -94,8 +94,8 @@ function Hero() {
       <header className="relative z-20 mx-auto w-full max-w-[1440px] p-2 sm:p-3">
         <nav className="flex items-center justify-between rounded-full bg-white p-[5px]" aria-label="Hauptnavigation">
           <div className="flex items-center gap-6">
-            <a href="/" className="flex h-9 items-center rounded-full pl-3 sm:h-10" aria-label="ThermoPartner Startseite">
-              <img src="/logo.svg" alt="ThermoPartner" width="84" height="48" className="h-8 w-auto sm:h-9" />
+            <a href="#top" className="flex h-9 items-center rounded-full pl-3 sm:h-10" aria-label="ThermoPartner Startseite">
+              <img src="./logo.svg" alt="ThermoPartner" width="84" height="48" className="h-8 w-auto sm:h-9" />
             </a>
             <ul className="hidden items-center gap-6 md:flex">
               {NAV.map((l) => (
@@ -198,8 +198,8 @@ function Hero() {
 }
 
 function About() {
-  const small = <img src="/anspruch.webp" alt="Techniker prüft eine Heizungsanlage" className="aspect-[438/346] w-full rounded-xl object-cover sm:rounded-2xl" />;
-  const large = <img src="/hero.webp" alt="Moderne Heizungsanlage im Keller" className="aspect-[3/2] w-full rounded-xl object-cover sm:rounded-2xl" />;
+  const small = <img src="./anspruch.webp" alt="Techniker prüft eine Heizungsanlage" className="aspect-[438/346] w-full rounded-xl object-cover sm:rounded-2xl" />;
+  const large = <img src="./hero.webp" alt="Moderne Heizungsanlage im Keller" className="aspect-[3/2] w-full rounded-xl object-cover sm:rounded-2xl" />;
   return (
     <section id="ueber-uns" className="overflow-hidden bg-white pb-12 pt-16 sm:pb-16 sm:pt-20 lg:pb-24 lg:pt-32">
       <div className="mx-auto max-w-[1440px]">
