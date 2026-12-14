@@ -49,231 +49,146 @@
 </head>
 <body>
 
-  <header class="site-header">
-    <div class="header-bar">
-      <a href="/" class="logo"><img src="assets/logo.svg" alt="ThermoPartner GmbH – Startseite" width="98" height="56"></a>
-      <nav class="main-nav" aria-label="Hauptnavigation">
-        <a href="#leistungen">Leistungen</a>
-        <a href="#ablauf">Ablauf</a>
-        <a href="#ueber-uns">Über uns</a>
-        <a href="#faq">Fragen</a>
-        <a href="#kontakt">Kontakt</a>
-      </nav>
-      <span class="header-hours">Erreichbar Mo–Fr, 7–17 Uhr</span>
-      <a href="tel:+41787833834" class="pill pill-dark header-cta"><span class="roll"><span data-text="Jetzt anrufen">Jetzt anrufen</span></span><span class="arrow"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></a>
-      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="menu"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg><span>Menü</span></button>
-    </div>
-  </header>
 
+<nav class="nav" aria-label="Hauptnavigation">
+  <a href="/" class="brand"><img src="assets/logo.svg" alt="ThermoPartner GmbH – Startseite" width="70" height="40"></a>
+  <div class="links">
+    <a href="#leistungen">Leistungen</a><a href="#ablauf">Ablauf</a><a href="#ueber-uns">Über uns</a><a href="#faq">Fragen</a><a href="#kontakt">Kontakt</a>
+  </div>
+  <a href="#kontakt" class="nav-cta">Anfrage senden</a>
+  <button class="burger" type="button" aria-label="Menü öffnen" aria-expanded="false" aria-controls="menu"><i></i><i></i></button>
   <div class="menu" id="menu">
-    <button class="menu-backdrop" type="button" tabindex="-1" aria-label="Menü schliessen"></button>
-    <div class="menu-sheet">
-      <p class="menu-hours">Erreichbar Mo–Fr, 7–17 Uhr</p>
-      <nav aria-label="Menü">
-        <a href="#leistungen">Leistungen</a>
-        <a href="#ablauf">Ablauf</a>
-        <a href="#ueber-uns">Über uns</a>
-        <a href="#faq">Fragen</a>
-        <a href="#kontakt">Kontakt</a>
-      </nav>
-      <a href="tel:+41787833834" class="pill pill-blue menu-call"><span class="roll"><span data-text="+41 78 783 38 34 anrufen">+41 78 783 38 34 anrufen</span></span><span class="arrow"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></a>
+    <a href="#leistungen">Leistungen</a><a href="#ablauf">Ablauf</a><a href="#ueber-uns">Über uns</a><a href="#faq">Fragen</a><a href="#kontakt">Kontakt</a>
+    <a href="tel:+41787833834">+41 78 783 38 34</a>
+    <a href="#kontakt" class="menu-cta">Anfrage senden</a>
+  </div>
+</nav>
+
+<header class="hero" id="top">
+  <div class="hero-copy">
+    <h1>Heizungsservice in Zürich,<br>klar abgesprochen.</h1>
+    <p class="hero-sub">Reparatur, Wartung und Heizungsersatz für Privathaushalte und Liegenschaften. Vor Beginn kennen Sie Umfang und voraussichtliche Kosten.</p>
+    <div class="hero-btns">
+      <a href="#kontakt" class="btn">Anfrage senden</a>
+      <a href="tel:+41787833834" class="tel">+41 78 783 38 34</a>
     </div>
   </div>
-
-  <main>
-    <section class="hero">
-      <div class="container hero-grid">
-        <div class="reveal">
-          <p class="hero-kicker">ThermoPartner GmbH, Zürich</p>
-          <h1>Ihre Heizung.<br>Unser Anliegen.</h1>
-          <p class="hero-text">Service, Wartung und Reparatur für Heizungen in der Stadt und Region Zürich. Wir begleiten Sie auch beim Heizungsersatz und bei Fragen zur Wärmepumpe.</p>
-          <div class="hero-buttons">
-            <a href="#kontakt" class="pill pill-blue"><span class="roll"><span data-text="Anfrage senden">Anfrage senden</span></span><span class="arrow"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></a>
-            <a href="tel:+41787833834" class="hero-tel"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 1.9.7 2.8a2 2 0 0 1-.5 2.1L8 9.9a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.8.7a2 2 0 0 1 1.7 2z"/></svg>+41 78 783 38 34 <small>Mo–Fr 7–17 Uhr</small></a>
-          </div>
-        </div>
-        <img src="assets/hero.webp" alt="Heizungsfachmann arbeitet an einer geöffneten Wandheizung" width="1200" height="900" class="hero-photo reveal">
+  <div class="band" role="presentation">
+    <div class="card">
+      <p class="card-kicker">ThermoPartner GmbH · Roswiesenstrasse 149, 8051 Zürich</p>
+      <p class="card-title">So läuft Ihr Auftrag</p>
+      <p class="card-meta">Mo–Fr, 7–17 Uhr · Stadt und Region Zürich</p>
+      <div class="tabs" role="tablist" aria-label="Leistung wählen"></div>
+      <div class="panel" role="tabpanel" id="panel">
+        <h3>Nächste Schritte</h3>
+        <ul class="rows"></ul>
+        <template id="icon-ok"><li><svg class="dot" viewBox="0 0 18 18" aria-hidden="true"><circle cx="9" cy="9" r="9" fill="currentColor"/><path d="M5.3 9.2 7.8 11.6 12.7 6.7" stroke="#fff" stroke-width="1.7" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg><span></span></li></template>
+        <template id="icon-next"><li><svg class="dot" viewBox="0 0 18 18" aria-hidden="true"><circle cx="9" cy="9" r="8.25" fill="none" stroke="currentColor" stroke-width="1.5"/><path d="M7.5 5.5 11 9l-3.5 3.5" stroke="currentColor" stroke-width="1.7" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg><span></span></li></template>
       </div>
-    </section>
-
-    <section class="section" id="leistungen">
-      <div class="container">
-        <h2 class="reveal">Was wir für Ihre Heizung tun.</h2>
-        <p class="lead">Von der Wartung bis zum Heizungsersatz: Wir klären, was Ihre Anlage braucht.</p>
-        <div class="svc-grid">
-          <a class="card reveal" href="#kontakt" data-leistung="Heizungsreparatur">
-            <span class="card-media">
-              <img src="assets/reparatur.webp" alt="Messung an der Steuerung einer Wandheizung" width="1200" height="800" loading="lazy">
-              <span class="card-btn" style="--w: 208px"><span>Reparatur anfragen</span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
-            </span>
-            <h3>Heizungsreparatur</h3>
-            <p>Bei Störungen prüfen wir die Ursache, erklären die Reparaturmöglichkeiten und besprechen das weitere Vorgehen.</p>
-          </a>
-          <a class="card reveal" href="#kontakt" data-leistung="Heizungswartung">
-            <span class="card-media">
-              <img src="assets/wartung.webp" alt="Kontrolle des Anlagendrucks mit Checkliste" width="1200" height="800" loading="lazy">
-              <span class="card-btn" style="--w: 192px"><span>Wartung anfragen</span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
-            </span>
-            <h3>Heizungswartung</h3>
-            <p>Wir prüfen den Zustand Ihrer Heizung und besprechen die Wartungsarbeiten, die Ihre Anlage braucht.</p>
-          </a>
-          <a class="card reveal" href="#kontakt" data-leistung="Heizungsservice">
-            <span class="card-media">
-              <img src="assets/service.webp" alt="Aufgeräumter Heizungsraum mit Wandheizung und Warmwasserspeicher" width="1200" height="800" loading="lazy">
-              <span class="card-btn" style="--w: 192px"><span>Service anfragen</span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
-            </span>
-            <h3>Heizungsservice</h3>
-            <p>Wir begleiten Sie bei Fragen zum Betrieb und zur Betreuung Ihrer Heizungsanlage.</p>
-          </a>
-          <a class="card reveal" href="#kontakt" data-leistung="Heizungsersatz">
-            <span class="card-media">
-              <img src="assets/ersatz.webp" alt="Fachmann und Hauseigentümer besprechen den Heizungsersatz am Plan" width="1200" height="800" loading="lazy">
-              <span class="card-btn" style="--w: 200px"><span>Ersatz besprechen</span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
-            </span>
-            <h3>Heizungsersatz</h3>
-            <p>Wir prüfen mit Ihnen die Möglichkeiten für einen Heizungsersatz und klären die nächsten Planungsschritte.</p>
-          </a>
-          <a class="card reveal" href="#kontakt" data-leistung="Wärmepumpe">
-            <span class="card-media">
-              <img src="assets/waermepumpe.webp" alt="Aussengerät einer Wärmepumpe neben einem Einfamilienhaus" width="1200" height="800" loading="lazy">
-              <span class="card-btn" style="--w: 208px"><span>Abklärung anfragen</span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
-            </span>
-            <h3>Wärmepumpen</h3>
-            <p>Wir klären, welche Anforderungen eine Wärmepumpe an Ihre Liegenschaft stellt und welche Schritte sinnvoll sind.</p>
-          </a>
-          <a class="card reveal" href="tel:+41787833834">
-            <span class="card-media">
-              <img src="assets/notfall.webp" alt="Hand prüft einen kalten Heizkörper am Fenster" width="1200" height="800" loading="lazy">
-              <span class="card-btn" style="--w: 168px"><span>Jetzt anrufen</span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
-            </span>
-            <h3>Heizungsnotfall</h3>
-            <p>Heizung ausgefallen? Rufen Sie uns an. Wir besprechen die Dringlichkeit und wann wir bei Ihnen sein können.</p>
-          </a>
-        </div>
-      </div>
-    </section>
-
-    <section class="section dark" id="ablauf">
-      <div class="container">
-        <h2>Drei Schritte. Eine Sorge weniger.</h2>
-        <ol class="steps reveal">
-          <li><h3>Schildern Sie Ihr Anliegen</h3><p>Nennen Sie uns die Angaben zur Liegenschaft und beschreiben Sie das Problem, gerne mit Fotos.</p></li>
-          <li><h3>Vorgehen gemeinsam klären</h3><p>Wir prüfen die Anlage, erklären die Möglichkeiten und vereinbaren mit Ihnen den Arbeitsumfang und die voraussichtlichen Kosten.</p></li>
-          <li><h3>Fachgerecht fertigstellen</h3><p>Wir führen die vereinbarten Arbeiten aus, prüfen die Heizung und erklären Ihnen die nächsten Wartungsschritte.</p></li>
-        </ol>
-      </div>
-    </section>
-
-    <section class="section" id="ueber-uns">
-      <div class="container">
-        <h2 class="reveal">Ein guter Start beginnt mit Klarheit.</h2>
-        <div class="about">
-          <img class="reveal" src="assets/anspruch.webp" alt="Heizungsfachmann bespricht mit einem Kunden die nächsten Schritte" width="1200" height="1607" loading="lazy">
-          <div class="about-text reveal">
-            <p class="lead">ThermoPartner GmbH ist ein neues Unternehmen aus Zürich. Kundenstimmen haben wir noch keine. Dafür sagen wir Ihnen, woran Sie uns messen können.</p>
-            <a href="#kontakt" class="pill pill-blue"><span class="roll"><span data-text="Anfrage senden">Anfrage senden</span></span><span class="arrow"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></a>
-          </div>
-          <dl class="principles reveal">
-            <div><dt>Klare Absprachen</dt><dd>Vor Beginn besprechen wir den Arbeitsumfang und die voraussichtlichen Kosten.</dd></div>
-            <div><dt>Sorgfältige Prüfung</dt><dd>Wir suchen die Ursache einer Störung, bevor wir etwas ersetzen.</dd></div>
-            <div><dt>Durchdachte Planung</dt><dd>Beim Heizungsersatz prüfen wir gemeinsam, welche Lösung zur Liegenschaft passt.</dd></div>
-            <div><dt>Verständliche Übergabe</dt><dd>Nach den Arbeiten erklären wir die Bedienung und beantworten offene Fragen.</dd></div>
-          </dl>
-        </div>
-      </div>
-    </section>
-
-    <section class="section tint" id="faq">
-      <div class="container faq">
-        <div>
-          <h2>Gut informiert vor unserem Besuch.</h2>
-          <p class="lead">Zu Kosten, Einsatzgebiet und Notfällen.</p>
-        </div>
-        <div class="faq-list">
-          <details name="faq" open>
-            <summary>Welche Heizungsarbeiten bieten Sie an?</summary>
-            <p>Heizungsservice, Wartung, Reparatur, Heizungsersatz und Wärmepumpen. Schildern Sie Ihr Anliegen, damit wir den passenden nächsten Schritt klären können.</p>
-          </details>
-          <details name="faq">
-            <summary>Wie werden die Kosten ermittelt?</summary>
-            <p>Die Kosten hängen vom Schaden, der Zugänglichkeit, den Ersatzteilen und dem Aufwand ab. Wir prüfen die Situation und besprechen Umfang und voraussichtliche Kosten, bevor wir die Arbeiten ausführen.</p>
-          </details>
-          <details name="faq">
-            <summary>Begleiten Sie einen Heizungsersatz?</summary>
-            <p>Ja. Wir prüfen mit Ihnen den Zustand der bestehenden Anlage, besprechen mögliche Lösungen für Ihre Liegenschaft und klären die nächsten Planungsschritte.</p>
-          </details>
-          <details name="faq">
-            <summary>Welche Angaben brauchen Sie für eine Anfrage?</summary>
-            <p>Hilfreich sind die Postleitzahl, die Art der Liegenschaft, das Heizsystem und eine kurze Beschreibung des Problems. Fotos der Anlage oder des Typenschilds helfen uns bei der Einschätzung.</p>
-          </details>
-          <details name="faq">
-            <summary>Was tun bei einer dringenden Reparatur?</summary>
-            <p>Rufen Sie uns bitte direkt an: <a href="tel:+41787833834">+41 78 783 38 34</a>. Das Kontaktformular ist nicht für Notfälle geeignet.</p>
-          </details>
-          <details name="faq">
-            <summary>Sind Sie auch in meiner Region tätig?</summary>
-            <p>Wir sind in der Stadt Zürich und in der Region Zürich tätig. Nennen Sie uns Ihre Postleitzahl, dann klären wir die Anfahrt.</p>
-          </details>
-        </div>
-      </div>
-    </section>
-
-    <section class="section dark" id="kontakt">
-      <div class="container contact">
-        <div>
-          <h2>Ihre Anlaufstelle für Heizungsfragen.</h2>
-          <p class="lead">Beschreiben Sie Ihr Anliegen, nennen Sie den Standort der Liegenschaft und Ihren Wunschtermin.</p>
-          <dl class="contact-list">
-            <div><dt>Telefon</dt><dd><a href="tel:+41787833834">+41 78 783 38 34</a></dd></div>
-            <div><dt>E-Mail</dt><dd><a href="mailto:service@thermopartner.ch">service@thermopartner.ch</a></dd></div>
-            <div><dt>Erreichbar</dt><dd>Mo–Fr, 7:00–17:00 Uhr</dd></div>
-            <div><dt>Adresse</dt><dd>Roswiesenstrasse 149, 8051 Zürich</dd></div>
-          </dl>
-        </div>
-        <form class="contact-form" id="anfrage-form" novalidate>
-          <h3>Was können wir für Sie tun?</h3>
-          <p>Wir melden uns mit dem Vorgehen und dem voraussichtlichen Aufwand. Bei Notfällen bitte anrufen.</p>
-          <div class="form-grid">
-            <label>Vor- und Nachname*<input name="name" required autocomplete="name"></label>
-            <label>E-Mail*<input name="email" type="email" required autocomplete="email"></label>
-            <label>Telefonnummer<input name="telefon" type="tel" autocomplete="tel"></label>
-            <label>Postleitzahl*<input name="plz" required inputmode="numeric" maxlength="4" pattern="\d{4}" autocomplete="postal-code"></label>
-            <label>Leistung*<select name="leistung" required>
-              <option value="">Bitte wählen</option>
-              <option>Heizungsreparatur</option><option>Heizungswartung</option><option>Heizungsservice</option>
-              <option>Heizungsersatz</option><option>Wärmepumpe</option>
-            </select></label>
-            <label>Wunschtermin<input name="wunschtermin" type="date"></label>
-            <label class="full">Liegenschaftsart*<select name="liegenschaft" required>
-              <option value="">Bitte wählen</option>
-              <option>Einfamilienhaus</option><option>Mehrfamilienhaus</option><option>Wohnung</option>
-              <option>Gewerbe</option><option>Andere</option>
-            </select></label>
-            <label class="full">Ihre Nachricht*<textarea name="nachricht" required rows="4"></textarea></label>
-          </div>
-          <input type="text" name="website" class="hp" tabindex="-1" autocomplete="off" aria-hidden="true">
-          <button type="submit" class="btn btn-primary">Anfrage senden</button>
-          <p class="form-status" role="status" aria-live="polite"></p>
-        </form>
-      </div>
-    </section>
-  </main>
-
-  <footer class="site-footer">
-    <div class="container footer-grid">
-      <img src="assets/logo.svg" alt="ThermoPartner GmbH – Heizungsservice &amp; Wartung" width="220" height="125" class="footer-logo" loading="lazy">
-      <nav aria-label="Fussnavigation">
-        <a href="#leistungen">Leistungen</a>
-        <a href="#ablauf">Ablauf</a>
-        <a href="#ueber-uns">Über uns</a>
-        <a href="#faq">Häufige Fragen</a>
-        <a href="#kontakt">Kontakt</a>
-        <a href="datenschutz.html">Datenschutz &amp; Impressum</a>
-      </nav>
     </div>
-    <p class="container footer-bottom">© ThermoPartner GmbH, Roswiesenstrasse 149, 8051 Zürich</p>
-  </footer>
+  </div>
+</header>
 
-  <script src="main.js"></script>
+<main>
+  <section class="section" id="leistungen">
+    <div class="wrap">
+      <h2 class="reveal">Was wir für Ihre Heizung tun.</h2>
+      <ul class="svc">
+        <li class="reveal"><a href="#kontakt" data-leistung="Heizungsreparatur"><h3>Heizungsreparatur</h3><p>Bei Störungen prüfen wir die Ursache, erklären die Reparaturmöglichkeiten und besprechen das weitere Vorgehen.</p><span class="arr" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></a></li>
+        <li class="reveal"><a href="#kontakt" data-leistung="Heizungswartung"><h3>Heizungswartung</h3><p>Wir prüfen den Zustand Ihrer Heizung und besprechen die Wartungsarbeiten, die Ihre Anlage braucht.</p><span class="arr" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></a></li>
+        <li class="reveal"><a href="#kontakt" data-leistung="Heizungsservice"><h3>Heizungsservice</h3><p>Wir begleiten Sie bei Fragen zum Betrieb und zur Betreuung Ihrer Heizungsanlage.</p><span class="arr" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></a></li>
+        <li class="reveal"><a href="#kontakt" data-leistung="Heizungsersatz"><h3>Heizungsersatz</h3><p>Wir prüfen mit Ihnen die Möglichkeiten für einen Heizungsersatz und klären die nächsten Planungsschritte.</p><span class="arr" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></a></li>
+        <li class="reveal"><a href="#kontakt" data-leistung="Wärmepumpe"><h3>Wärmepumpen</h3><p>Wir klären, welche Anforderungen eine Wärmepumpe an Ihre Liegenschaft stellt und welche Schritte sinnvoll sind.</p><span class="arr" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></a></li>
+        <li class="urgent reveal"><a href="tel:+41787833834"><h3>Heizung ausgefallen?</h3><p>Rufen Sie uns an: +41 78 783 38 34. Wir besprechen die Dringlichkeit und wann wir bei Ihnen sein können.</p><span class="arr" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></a></li>
+      </ul>
+    </div>
+  </section>
+
+  <section class="section dark" id="ablauf">
+    <div class="wrap">
+      <h2 class="reveal">Drei Schritte. Eine Sorge weniger.</h2>
+      <ol class="steps reveal">
+        <li><h3>Schildern Sie Ihr Anliegen</h3><p>Nennen Sie uns die Angaben zur Liegenschaft und beschreiben Sie das Problem, gerne mit Fotos.</p></li>
+        <li><h3>Vorgehen gemeinsam klären</h3><p>Wir prüfen die Anlage, erklären die Möglichkeiten und vereinbaren mit Ihnen den Arbeitsumfang und die voraussichtlichen Kosten.</p></li>
+        <li><h3>Fachgerecht fertigstellen</h3><p>Wir führen die vereinbarten Arbeiten aus, prüfen die Heizung und erklären Ihnen die nächsten Wartungsschritte.</p></li>
+      </ol>
+    </div>
+  </section>
+
+  <section class="section" id="ueber-uns">
+    <div class="wrap about">
+      <img class="reveal" src="assets/anspruch.webp" alt="Heizungsfachmann bespricht mit einem Kunden die nächsten Schritte" width="1200" height="1607" loading="lazy">
+      <div class="reveal">
+        <h2>Ein guter Start beginnt mit Klarheit.</h2>
+        <p class="lead">ThermoPartner GmbH ist ein neues Unternehmen aus Zürich. Kundenstimmen haben wir noch keine. Dafür sagen wir Ihnen, woran Sie uns messen können.</p>
+        <dl class="principles">
+          <div><dt>Klare Absprachen</dt><dd>Vor Beginn besprechen wir den Arbeitsumfang und die voraussichtlichen Kosten.</dd></div>
+          <div><dt>Sorgfältige Prüfung</dt><dd>Wir suchen die Ursache einer Störung, bevor wir etwas ersetzen.</dd></div>
+          <div><dt>Durchdachte Planung</dt><dd>Beim Heizungsersatz prüfen wir gemeinsam, welche Lösung zur Liegenschaft passt.</dd></div>
+          <div><dt>Verständliche Übergabe</dt><dd>Nach den Arbeiten erklären wir die Bedienung und beantworten offene Fragen.</dd></div>
+        </dl>
+      </div>
+    </div>
+  </section>
+
+  <section class="section tint" id="faq">
+    <div class="wrap faq">
+      <div class="reveal"><h2>Gut informiert vor unserem Besuch.</h2><p class="lead">Zu Kosten, Einsatzgebiet und Notfällen.</p></div>
+      <div class="reveal">
+        <details name="faq" open><summary>Welche Heizungsarbeiten bieten Sie an?</summary><p>Heizungsservice, Wartung, Reparatur, Heizungsersatz und Wärmepumpen. Schildern Sie Ihr Anliegen, damit wir den passenden nächsten Schritt klären können.</p></details>
+        <details name="faq"><summary>Wie werden die Kosten ermittelt?</summary><p>Die Kosten hängen vom Schaden, der Zugänglichkeit, den Ersatzteilen und dem Aufwand ab. Wir prüfen die Situation und besprechen Umfang und voraussichtliche Kosten, bevor wir die Arbeiten ausführen.</p></details>
+        <details name="faq"><summary>Begleiten Sie einen Heizungsersatz?</summary><p>Ja. Wir prüfen mit Ihnen den Zustand der bestehenden Anlage, besprechen mögliche Lösungen für Ihre Liegenschaft und klären die nächsten Planungsschritte.</p></details>
+        <details name="faq"><summary>Welche Angaben brauchen Sie für eine Anfrage?</summary><p>Hilfreich sind die Postleitzahl, die Art der Liegenschaft, das Heizsystem und eine kurze Beschreibung des Problems. Fotos der Anlage oder des Typenschilds helfen uns bei der Einschätzung.</p></details>
+        <details name="faq"><summary>Was tun bei einer dringenden Reparatur?</summary><p>Rufen Sie uns bitte direkt an: +41 78 783 38 34. Das Kontaktformular ist nicht für Notfälle geeignet.</p></details>
+        <details name="faq"><summary>Sind Sie auch in meiner Region tätig?</summary><p>Wir sind in der Stadt Zürich und in der Region Zürich tätig. Nennen Sie uns Ihre Postleitzahl, dann klären wir die Anfahrt.</p></details>
+      </div>
+    </div>
+  </section>
+
+  <section class="section dark" id="kontakt">
+    <div class="wrap contact">
+      <div class="reveal">
+        <h2>Ihre Anlaufstelle für Heizungsfragen.</h2>
+        <p class="lead">Beschreiben Sie Ihr Anliegen, nennen Sie den Standort der Liegenschaft und Ihren Wunschtermin.</p>
+        <dl class="clist">
+          <div><dt>Telefon</dt><dd><a href="tel:+41787833834">+41 78 783 38 34</a></dd></div>
+          <div><dt>E-Mail</dt><dd><a href="mailto:service@thermopartner.ch">service@thermopartner.ch</a></dd></div>
+          <div><dt>Erreichbar</dt><dd>Mo–Fr, 7:00–17:00 Uhr</dd></div>
+          <div><dt>Adresse</dt><dd>Roswiesenstrasse 149, 8051 Zürich</dd></div>
+        </dl>
+      </div>
+      <form id="anfrage-form" class="reveal" novalidate>
+        <h3>Was können wir für Sie tun?</h3>
+        <div class="fgrid">
+          <label>Vor- und Nachname*<input name="name" required autocomplete="name"></label>
+          <label>E-Mail*<input name="email" type="email" required autocomplete="email"></label>
+          <label>Telefonnummer<input name="telefon" type="tel" autocomplete="tel"></label>
+          <label>Postleitzahl*<input name="plz" required inputmode="numeric" maxlength="4" pattern="\d{4}" autocomplete="postal-code"></label>
+          <label>Leistung*<select name="leistung" required>
+            <option value="">Bitte wählen</option><option>Heizungsreparatur</option><option>Heizungswartung</option><option>Heizungsservice</option><option>Heizungsersatz</option><option>Wärmepumpe</option>
+          </select></label>
+          <label>Wunschtermin<input name="wunschtermin" type="date"></label>
+          <label class="full">Liegenschaftsart*<select name="liegenschaft" required>
+            <option value="">Bitte wählen</option><option>Einfamilienhaus</option><option>Mehrfamilienhaus</option><option>Wohnung</option><option>Gewerbe</option><option>Andere</option>
+          </select></label>
+          <label class="full">Ihre Nachricht*<textarea name="nachricht" required rows="4"></textarea></label>
+        </div>
+        <input type="text" name="website" class="hp" tabindex="-1" autocomplete="off" aria-hidden="true">
+        <button type="submit" class="btn">Anfrage senden</button>
+        <p class="form-status" role="status" aria-live="polite"></p>
+      </form>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <img src="assets/logo.svg" alt="ThermoPartner GmbH" width="120" height="68">
+    <nav aria-label="Fussnavigation"><a href="#leistungen">Leistungen</a><a href="#ablauf">Ablauf</a><a href="#faq">Fragen</a><a href="#kontakt">Kontakt</a><a href="datenschutz.html">Datenschutz &amp; Impressum</a></nav>
+    <p class="copy">© ThermoPartner GmbH, Roswiesenstrasse 149, 8051 Zürich</p>
+  </div>
+</footer>
+
+<script src="main.js"></script>
 </body>
 </html>
