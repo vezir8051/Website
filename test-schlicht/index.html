@@ -1,0 +1,393 @@
+<!DOCTYPE html>
+<html lang="de-CH">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ThermoPartner Testversion schlicht</title>
+<meta name="claude:search" content="Schlichte Testversion der Website eines Heizungsunternehmens aus Zürich. Schwarze Menüleiste, grosse zentrierte Überschrift, blaues Band mit einer Karte, die den Ablauf je Leistung zeigt, darunter Leistungen als Liste, Ablauf, Fragen und Kontaktformular. Landingpage mit wenig Bildern.">
+<meta name="robots" content="noindex">
+<link rel="icon" href="logo.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Figtree:wght@300..700&display=swap">
+<style>
+:root{
+  color-scheme:light;
+  --ink:#0b0f17;--soft:#4a5262;--muted:#8a919d;--line:#e6e8ec;--bg:#fff;--tint:#f4f5f7;
+  --blue:#1347ae;--blue-hover:#0e3788;--ok:#1f8a3b;--warn:#e0941b;
+  --page:min(1240px,100% - 2*clamp(18px,4vw,56px));
+  --ease:cubic-bezier(.22,1,.36,1);
+}
+*,*::before,*::after{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:96px}
+@media (prefers-reduced-motion:no-preference){html{scroll-behavior:smooth}}
+body{margin:0;background:var(--bg);color:var(--ink);font:400 17px/1.55 Figtree,-apple-system,"Segoe UI",Helvetica,Arial,sans-serif;-webkit-font-smoothing:antialiased;overflow-x:clip}
+h1,h2,h3,p,dl,dd,ol{margin:0;padding:0}
+h1,h2,h3{font-weight:500;letter-spacing:-.035em;line-height:1.08}
+a{color:inherit;text-decoration:none}
+img{display:block;max-width:100%;height:auto}
+:focus-visible{outline:2px solid var(--blue);outline-offset:3px;border-radius:6px}
+.wrap{width:var(--page);margin-inline:auto}
+
+/* Menüleiste: schwarze Pille */
+.nav{position:fixed;z-index:10;top:16px;left:50%;translate:-50% 0;width:min(900px,100% - 24px);height:56px;
+  display:flex;align-items:center;gap:8px;padding:0 6px 0 10px;background:#000;color:#fff;border-radius:28px}
+.brand{display:flex;align-items:center;gap:8px;padding:0 8px;font-weight:700;letter-spacing:-.02em;white-space:nowrap}
+.brand span{display:grid;place-items:center;width:30px;height:30px;border-radius:50%;background:#fff;color:var(--blue);font-size:12px;letter-spacing:-.04em}
+.links{display:flex;gap:28px;margin:0 auto;font-size:15px;font-weight:500}
+.links a{padding:14px 0;transition:opacity .2s}
+.links a:hover{opacity:.65}
+.nav-cta{display:inline-flex;align-items:center;height:42px;padding:0 20px;border-radius:21px;background:#fff;color:#000;font-size:15px;font-weight:600;white-space:nowrap}
+.burger{display:none;margin-left:auto;width:44px;height:44px;border:0;border-radius:22px;background:none;cursor:pointer;flex-direction:column;justify-content:center;gap:5px;padding:0 12px}
+.burger i{display:block;height:2px;background:#fff;border-radius:1px;transition:transform .22s}
+.nav.open .burger i:first-child{transform:translateY(3.5px) rotate(45deg)}
+.nav.open .burger i:last-child{transform:translateY(-3.5px) rotate(-45deg)}
+.menu{position:absolute;top:calc(100% + 8px);right:0;min-width:230px;padding:10px;display:flex;flex-direction:column;background:#000;border-radius:20px;
+  opacity:0;translate:0 -6px;pointer-events:none;transition:opacity .2s,translate .2s}
+.nav.open .menu{opacity:1;translate:0 0;pointer-events:auto}
+.menu a{padding:12px 14px;border-radius:12px;font-weight:500}
+.menu a:hover{background:rgba(255,255,255,.1)}
+.menu .menu-cta{margin-top:6px;background:#fff;color:#000;text-align:center;border-radius:22px;font-weight:600}
+
+/* Startbereich */
+.hero{min-height:100svh;display:grid;grid-template-rows:1fr auto;padding-top:96px}
+.hero-copy{align-self:center;text-align:center;padding:clamp(40px,8vh,90px) 16px clamp(32px,5vh,56px)}
+h1{font-size:clamp(36px,5.4vw,72px);letter-spacing:-.055em;line-height:1.04;text-wrap:balance}
+.hero-sub{margin:22px auto 0;max-width:34em;font-size:clamp(16px,1.3vw,19px);color:var(--soft);letter-spacing:-.02em;text-wrap:balance}
+.hero-btns{margin-top:32px;display:flex;flex-wrap:wrap;justify-content:center;align-items:center;gap:12px 20px}
+.btn{display:inline-flex;align-items:center;gap:10px;height:48px;padding:0 24px;border:0;border-radius:24px;background:#000;color:#fff;font:inherit;font-size:16px;font-weight:600;cursor:pointer;transition:background-color .2s}
+.btn:hover{background:#222}
+.btn-blue{background:var(--blue)}.btn-blue:hover{background:var(--blue-hover)}
+.tel{font-weight:600;border-bottom:1.5px solid currentColor;padding:4px 0}
+
+/* Blaues Band mit Karte */
+.band{position:relative;background:var(--blue);height:clamp(280px,42vh,420px);overflow:hidden}
+.card{position:absolute;left:50%;top:clamp(36px,7vh,64px);translate:-50% 0;width:min(620px,100% - 32px);
+  background:#f4f5f7;border-radius:18px;padding:22px 20px 20px;box-shadow:0 0 0 1px rgba(255,255,255,.55),0 24px 64px rgba(3,20,60,.25)}
+.card-kicker{font-size:14px;color:var(--soft);letter-spacing:-.02em}
+.card-title{margin-top:6px;font-size:23px;font-weight:400;letter-spacing:-.045em}
+.card-meta{margin-top:8px;font-size:14px;color:var(--muted)}
+.tabs{margin-top:18px;display:flex;gap:4px;overflow-x:auto;scrollbar-width:none}
+.tab{position:relative;flex:none;height:38px;padding:0 16px;border:0;border-radius:10px 10px 0 0;background:none;font:inherit;font-size:14px;color:var(--muted);cursor:pointer}
+.tab[aria-selected=true]{background:#fff;color:var(--ink);font-weight:600}
+.tab[aria-selected=true]::after{content:"";position:absolute;left:12px;right:12px;bottom:0;height:2px;background:var(--blue);border-radius:1px}
+.panel{background:#fff;border-radius:0 12px 12px 12px;padding:14px}
+.panel h3{font-size:16px;letter-spacing:-.02em;font-weight:600}
+.rows{margin-top:10px;display:grid;gap:8px;list-style:none;padding:0}
+.rows li{display:grid;grid-template-columns:20px 1fr;gap:10px;align-items:start;padding:10px 12px;border:1px solid var(--line);border-radius:10px;font-size:15px;line-height:1.35}
+.rows small{display:block;margin-top:2px;font-size:13px;color:var(--muted)}
+.dot{width:18px;height:18px;margin-top:1px}
+
+/* Abschnitte */
+.section{padding:clamp(64px,9vw,120px) 0}
+.section h2{font-size:clamp(30px,4vw,52px);max-width:16em}
+.lead{margin-top:16px;max-width:36em;color:var(--soft)}
+.dark{background:var(--ink);color:#fff}
+.dark .lead{color:rgba(255,255,255,.75)}
+.tint{background:var(--tint)}
+
+/* Leistungen als Liste */
+.svc{margin-top:48px;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0 48px;list-style:none;padding:0}
+.svc li{border-top:1px solid var(--line)}
+.svc a{display:grid;grid-template-columns:1fr auto;gap:6px 20px;padding:26px 0}
+.svc h3{font-size:24px;letter-spacing:-.035em}
+.svc p{grid-column:1;font-size:16px;color:var(--soft)}
+.arr{grid-row:1/3;grid-column:2;align-self:center;display:grid;place-items:center;width:44px;height:44px;border-radius:50%;border:1px solid var(--line);transition:background-color .3s,border-color .3s,color .3s}
+.arr svg{width:18px;height:18px;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round;transition:rotate .4s var(--ease)}
+.svc a:hover .arr,.svc a:focus-visible .arr{background:var(--blue);border-color:var(--blue);color:#fff}
+.svc a:hover .arr svg,.svc a:focus-visible .arr svg{rotate:-45deg}
+.svc .urgent{grid-column:1/-1;margin-top:24px;border:0}
+.svc .urgent a{padding:28px clamp(20px,3vw,36px);background:var(--blue);color:#fff;border-radius:18px}
+.svc .urgent p{color:rgba(255,255,255,.82)}
+.svc .urgent .arr{border-color:rgba(255,255,255,.4)}
+.svc .urgent a:hover .arr{background:#fff;color:var(--blue);border-color:#fff}
+
+/* Ablauf */
+.steps{margin-top:48px;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:32px;list-style:none;padding:0;counter-reset:s}
+.steps li{counter-increment:s;padding-top:20px;border-top:1px solid rgba(255,255,255,.22)}
+.steps li::before{content:counter(s);display:block;font-size:44px;font-weight:300;line-height:1;color:#9dbcf5}
+.steps h3{margin-top:18px;font-size:21px;letter-spacing:-.02em}
+.steps p{margin-top:8px;font-size:16px;color:rgba(255,255,255,.75)}
+
+/* Über uns */
+.about{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr);gap:clamp(32px,6vw,96px);align-items:start}
+.about img{width:100%;aspect-ratio:4/5;object-fit:cover;border-radius:18px}
+.principles{margin-top:40px;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:32px 40px}
+.principles dt{font-size:21px;font-weight:600;letter-spacing:-.02em}
+.principles dd{margin-top:6px;color:var(--soft);font-size:16px}
+
+/* Fragen */
+.faq{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.6fr);gap:clamp(32px,5vw,72px)}
+.faq details{border-bottom:1px solid var(--line)}
+.faq details:first-child{border-top:1px solid var(--line)}
+.faq summary{list-style:none;cursor:pointer;padding:20px 0;display:flex;justify-content:space-between;gap:16px;font-size:19px;font-weight:500;letter-spacing:-.02em}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary::after{content:"+";flex:none;display:grid;place-items:center;width:24px;height:24px;margin-right:6px;color:var(--blue);font-size:24px;line-height:1;transition:rotate .3s var(--ease)}
+.faq [open] summary::after{rotate:45deg}
+.faq details p{padding:0 40px 20px 0;color:var(--soft);font-size:16px}
+
+/* Kontakt */
+.contact{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.15fr);gap:clamp(32px,5vw,72px)}
+.clist{margin-top:32px}
+.clist div{display:grid;grid-template-columns:100px minmax(0,1fr);gap:12px;padding:14px 0;border-top:1px solid rgba(255,255,255,.18);overflow-wrap:anywhere}
+.clist dt{color:rgba(255,255,255,.6)}
+form{background:#fff;color:var(--ink);border-radius:18px;padding:clamp(22px,3vw,32px)}
+form h3{font-size:24px}
+.fgrid{margin-top:20px;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
+.fgrid label{display:grid;gap:6px;font-size:14.5px;font-weight:500}
+.fgrid .full{grid-column:1/-1}
+input,select,textarea{width:100%;min-height:48px;padding:10px 14px;font:inherit;font-size:16px;color:var(--ink);background:#fff;border:1px solid #b9bec7;border-radius:12px}
+textarea{resize:vertical}
+input:focus-visible,select:focus-visible,textarea:focus-visible{outline:2px solid var(--blue);outline-offset:0;border-color:var(--blue)}
+form .btn{margin-top:22px}
+.status{margin-top:12px;font-size:15px;color:var(--soft)}
+.status:empty{display:none}
+footer{padding:36px 0;font-size:15px;color:var(--soft);border-top:1px solid var(--line)}
+footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:16px}
+footer img{width:120px}
+footer nav{display:flex;flex-wrap:wrap;gap:8px 24px}
+.test-note{font-size:13px;color:var(--muted)}
+
+/* Einblenden beim Laden und Scrollen */
+@keyframes wipe{from{clip-path:inset(0 0 100% 0)}to{clip-path:inset(0 0 0 0)}}
+@keyframes drop{from{opacity:0;translate:-50% -10px}to{opacity:1;translate:-50% 0}}
+@keyframes rise{from{opacity:0;translate:0 16px}to{opacity:1;translate:0 0}}
+@keyframes rise-card{from{opacity:0;translate:-50% 24px}to{opacity:1;translate:-50% 0}}
+@media (prefers-reduced-motion:no-preference){
+  .js .nav{animation:drop .62s var(--ease) .05s both}
+  .js h1{animation:wipe .92s var(--ease) .3s both}
+  .js .hero-sub{animation:rise .62s var(--ease) .62s both}
+  .js .hero-btns{animation:rise .58s var(--ease) .78s both}
+  .js .card{animation:rise-card .94s var(--ease) .88s both}
+  .js .reveal{opacity:0;translate:0 20px;transition:opacity .8s var(--ease),translate .8s var(--ease)}
+  .js .reveal.in{opacity:1;translate:0 0}
+}
+
+@media (max-width:900px){
+  .links,.nav-cta{display:none}
+  .burger{display:flex}
+  .svc,.steps,.about,.faq,.contact{grid-template-columns:minmax(0,1fr)}
+  .about img{aspect-ratio:4/3}
+}
+@media (max-width:600px){
+  .principles,.fgrid{grid-template-columns:minmax(0,1fr)}
+  h1 br{display:none}
+  .card{padding:18px 14px 14px}
+  .card-title{font-size:20px}
+  .tabs{gap:2px}
+  .tab{flex:1 1 auto;padding:0 6px;font-size:13px}
+  .tab[aria-selected=true]::after{left:6px;right:6px}
+  .clist div{grid-template-columns:minmax(0,1fr);gap:2px}
+  .faq details p{padding-right:0}
+}
+</style>
+<script>document.documentElement.className="js";</script>
+</head>
+<body>
+
+<nav class="nav" aria-label="Hauptnavigation">
+  <a href="#top" class="brand"><span aria-hidden="true">TP</span>ThermoPartner</a>
+  <div class="links">
+    <a href="#leistungen">Leistungen</a><a href="#ablauf">Ablauf</a><a href="#ueber-uns">Über uns</a><a href="#faq">Fragen</a>
+  </div>
+  <a href="#kontakt" class="nav-cta">Anfrage senden</a>
+  <button class="burger" type="button" aria-label="Menü öffnen" aria-expanded="false" aria-controls="menu"><i></i><i></i></button>
+  <div class="menu" id="menu">
+    <a href="#leistungen">Leistungen</a><a href="#ablauf">Ablauf</a><a href="#ueber-uns">Über uns</a><a href="#faq">Fragen</a>
+    <a href="#kontakt" class="menu-cta">Anfrage senden</a>
+  </div>
+</nav>
+
+<header class="hero" id="top">
+  <div class="hero-copy">
+    <h1>Heizungsservice in Zürich,<br>klar abgesprochen.</h1>
+    <p class="hero-sub">Reparatur, Wartung und Heizungsersatz für Privathaushalte und Liegenschaften. Vor Beginn kennen Sie Umfang und voraussichtliche Kosten.</p>
+    <div class="hero-btns">
+      <a href="#kontakt" class="btn">Anfrage senden</a>
+      <a href="tel:+41787833834" class="tel">+41 78 783 38 34</a>
+    </div>
+  </div>
+  <div class="band" role="presentation">
+    <div class="card">
+      <p class="card-kicker">ThermoPartner GmbH · Roswiesenstrasse 149, 8051 Zürich</p>
+      <p class="card-title">So läuft Ihr Auftrag</p>
+      <p class="card-meta">Mo–Fr, 7–17 Uhr · Stadt und Region Zürich</p>
+      <div class="tabs" role="tablist" aria-label="Leistung wählen"></div>
+      <div class="panel" role="tabpanel" id="panel">
+        <h3>Nächste Schritte</h3>
+        <ul class="rows"></ul>
+        <template id="icon-ok"><li><svg class="dot" viewBox="0 0 18 18" aria-hidden="true"><circle cx="9" cy="9" r="9" fill="#1f8a3b"/><path d="M5.3 9.2 7.8 11.6 12.7 6.7" stroke="#fff" stroke-width="1.7" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg><span></span></li></template>
+        <template id="icon-next"><li><svg class="dot" viewBox="0 0 18 18" aria-hidden="true"><circle cx="9" cy="9" r="9" fill="#1347ae"/><path d="M7.5 5.5 11 9l-3.5 3.5" stroke="#fff" stroke-width="1.7" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg><span></span></li></template>
+      </div>
+    </div>
+  </div>
+</header>
+
+<main>
+  <section class="section" id="leistungen">
+    <div class="wrap">
+      <h2 class="reveal">Was wir für Ihre Heizung tun.</h2>
+      <ul class="svc">
+        <li class="reveal"><a href="#kontakt" data-leistung="Heizungsreparatur"><h3>Heizungsreparatur</h3><p>Bei Störungen prüfen wir die Ursache, erklären die Reparaturmöglichkeiten und besprechen das weitere Vorgehen.</p><span class="arr" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></a></li>
+        <li class="reveal"><a href="#kontakt" data-leistung="Heizungswartung"><h3>Heizungswartung</h3><p>Wir prüfen den Zustand Ihrer Heizung und besprechen die Wartungsarbeiten, die Ihre Anlage braucht.</p><span class="arr" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></a></li>
+        <li class="reveal"><a href="#kontakt" data-leistung="Heizungsservice"><h3>Heizungsservice</h3><p>Wir begleiten Sie bei Fragen zum Betrieb und zur Betreuung Ihrer Heizungsanlage.</p><span class="arr" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></a></li>
+        <li class="reveal"><a href="#kontakt" data-leistung="Heizungsersatz"><h3>Heizungsersatz</h3><p>Wir prüfen mit Ihnen die Möglichkeiten für einen Heizungsersatz und klären die nächsten Planungsschritte.</p><span class="arr" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></a></li>
+        <li class="reveal"><a href="#kontakt" data-leistung="Wärmepumpe"><h3>Wärmepumpen</h3><p>Wir klären, welche Anforderungen eine Wärmepumpe an Ihre Liegenschaft stellt und welche Schritte sinnvoll sind.</p><span class="arr" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></a></li>
+        <li class="urgent reveal"><a href="tel:+41787833834"><h3>Heizung ausgefallen?</h3><p>Rufen Sie uns an: +41 78 783 38 34. Wir besprechen die Dringlichkeit und wann wir bei Ihnen sein können.</p><span class="arr" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></a></li>
+      </ul>
+    </div>
+  </section>
+
+  <section class="section dark" id="ablauf">
+    <div class="wrap">
+      <h2 class="reveal">Drei Schritte. Eine Sorge weniger.</h2>
+      <ol class="steps reveal">
+        <li><h3>Schildern Sie Ihr Anliegen</h3><p>Nennen Sie uns die Angaben zur Liegenschaft und beschreiben Sie das Problem, gerne mit Fotos.</p></li>
+        <li><h3>Vorgehen gemeinsam klären</h3><p>Wir prüfen die Anlage, erklären die Möglichkeiten und vereinbaren mit Ihnen den Arbeitsumfang und die voraussichtlichen Kosten.</p></li>
+        <li><h3>Fachgerecht fertigstellen</h3><p>Wir führen die vereinbarten Arbeiten aus, prüfen die Heizung und erklären Ihnen die nächsten Wartungsschritte.</p></li>
+      </ol>
+    </div>
+  </section>
+
+  <section class="section" id="ueber-uns">
+    <div class="wrap about">
+      <img class="reveal" src="anspruch.webp" alt="Heizungsfachmann bespricht mit einem Kunden die nächsten Schritte" width="1200" height="1607" loading="lazy">
+      <div class="reveal">
+        <h2>Ein guter Start beginnt mit Klarheit.</h2>
+        <p class="lead">ThermoPartner GmbH ist ein neues Unternehmen aus Zürich. Kundenstimmen haben wir noch keine. Dafür sagen wir Ihnen, woran Sie uns messen können.</p>
+        <dl class="principles">
+          <div><dt>Klare Absprachen</dt><dd>Vor Beginn besprechen wir den Arbeitsumfang und die voraussichtlichen Kosten.</dd></div>
+          <div><dt>Sorgfältige Prüfung</dt><dd>Wir suchen die Ursache einer Störung, bevor wir etwas ersetzen.</dd></div>
+          <div><dt>Durchdachte Planung</dt><dd>Beim Heizungsersatz prüfen wir gemeinsam, welche Lösung zur Liegenschaft passt.</dd></div>
+          <div><dt>Verständliche Übergabe</dt><dd>Nach den Arbeiten erklären wir die Bedienung und beantworten offene Fragen.</dd></div>
+        </dl>
+      </div>
+    </div>
+  </section>
+
+  <section class="section tint" id="faq">
+    <div class="wrap faq">
+      <div class="reveal"><h2>Gut informiert vor unserem Besuch.</h2><p class="lead">Zu Kosten, Einsatzgebiet und Notfällen.</p></div>
+      <div class="reveal">
+        <details name="faq" open><summary>Welche Heizungsarbeiten bieten Sie an?</summary><p>Heizungsservice, Wartung, Reparatur, Heizungsersatz und Wärmepumpen. Schildern Sie Ihr Anliegen, damit wir den passenden nächsten Schritt klären können.</p></details>
+        <details name="faq"><summary>Wie werden die Kosten ermittelt?</summary><p>Die Kosten hängen vom Schaden, der Zugänglichkeit, den Ersatzteilen und dem Aufwand ab. Wir prüfen die Situation und besprechen Umfang und voraussichtliche Kosten, bevor wir die Arbeiten ausführen.</p></details>
+        <details name="faq"><summary>Begleiten Sie einen Heizungsersatz?</summary><p>Ja. Wir prüfen mit Ihnen den Zustand der bestehenden Anlage, besprechen mögliche Lösungen für Ihre Liegenschaft und klären die nächsten Planungsschritte.</p></details>
+        <details name="faq"><summary>Welche Angaben brauchen Sie für eine Anfrage?</summary><p>Hilfreich sind die Postleitzahl, die Art der Liegenschaft, das Heizsystem und eine kurze Beschreibung des Problems. Fotos der Anlage oder des Typenschilds helfen uns bei der Einschätzung.</p></details>
+        <details name="faq"><summary>Was tun bei einer dringenden Reparatur?</summary><p>Rufen Sie uns bitte direkt an: +41 78 783 38 34. Das Kontaktformular ist nicht für Notfälle geeignet.</p></details>
+        <details name="faq"><summary>Sind Sie auch in meiner Region tätig?</summary><p>Wir sind in der Stadt Zürich und in der Region Zürich tätig. Nennen Sie uns Ihre Postleitzahl, dann klären wir die Anfahrt.</p></details>
+      </div>
+    </div>
+  </section>
+
+  <section class="section dark" id="kontakt">
+    <div class="wrap contact">
+      <div class="reveal">
+        <h2>Ihre Anlaufstelle für Heizungsfragen.</h2>
+        <p class="lead">Beschreiben Sie Ihr Anliegen, nennen Sie den Standort der Liegenschaft und Ihren Wunschtermin.</p>
+        <dl class="clist">
+          <div><dt>Telefon</dt><dd><a href="tel:+41787833834">+41 78 783 38 34</a></dd></div>
+          <div><dt>E-Mail</dt><dd><a href="mailto:service@thermopartner.ch">service@thermopartner.ch</a></dd></div>
+          <div><dt>Erreichbar</dt><dd>Mo–Fr, 7:00–17:00 Uhr</dd></div>
+          <div><dt>Adresse</dt><dd>Roswiesenstrasse 149, 8051 Zürich</dd></div>
+        </dl>
+      </div>
+      <form id="form" class="reveal" novalidate>
+        <h3>Was können wir für Sie tun?</h3>
+        <div class="fgrid">
+          <label>Vor- und Nachname*<input name="name" required autocomplete="name"></label>
+          <label>E-Mail*<input name="email" type="email" required autocomplete="email"></label>
+          <label>Telefonnummer<input name="telefon" type="tel" autocomplete="tel"></label>
+          <label>Postleitzahl*<input name="plz" required inputmode="numeric" maxlength="4" pattern="\d{4}" autocomplete="postal-code"></label>
+          <label class="full">Leistung*<select name="leistung" required>
+            <option value="">Bitte wählen</option><option>Heizungsreparatur</option><option>Heizungswartung</option><option>Heizungsservice</option><option>Heizungsersatz</option><option>Wärmepumpe</option>
+          </select></label>
+          <label class="full">Ihre Nachricht*<textarea name="nachricht" required rows="4"></textarea></label>
+        </div>
+        <button type="submit" class="btn btn-blue">Anfrage senden</button>
+        <p class="status" role="status" aria-live="polite"></p>
+      </form>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <img src="logo.svg" alt="ThermoPartner GmbH" width="120" height="68">
+    <nav aria-label="Fussnavigation"><a href="#leistungen">Leistungen</a><a href="#ablauf">Ablauf</a><a href="#faq">Fragen</a><a href="#kontakt">Kontakt</a></nav>
+    <p class="test-note">Testversion. Das Formular sendet hier nichts.</p>
+  </div>
+</footer>
+
+<script>
+{
+  const nav = document.querySelector(".nav");
+  const burger = nav.querySelector(".burger");
+  const setMenu = (open) => {
+    nav.classList.toggle("open", open);
+    burger.setAttribute("aria-expanded", open);
+    burger.setAttribute("aria-label", open ? "Menü schliessen" : "Menü öffnen");
+  };
+  burger.addEventListener("click", (e) => { e.stopPropagation(); setMenu(!nav.classList.contains("open")); });
+  nav.querySelectorAll(".menu a").forEach((a) => a.addEventListener("click", () => setMenu(false)));
+  document.addEventListener("click", (e) => { if (!nav.contains(e.target)) setMenu(false); });
+  document.addEventListener("keydown", (e) => { if (e.key === "Escape" && nav.classList.contains("open")) { setMenu(false); burger.focus(); } });
+
+  // Karte im blauen Band: Ablauf je Leistung (Inhalte aus den Leistungstexten)
+  const DATA = [
+    ["Reparatur", [["Ursache der Störung prüfen", "Bevor wir etwas ersetzen"], ["Reparaturmöglichkeiten erklären", "Mit voraussichtlichen Kosten"]]],
+    ["Wartung", [["Zustand der Heizung prüfen", "Vor Ort bei Ihnen"], ["Nötige Wartungsarbeiten besprechen", "Umfang vor Beginn vereinbart"]]],
+    ["Ersatz", [["Bestehende Anlage beurteilen", "Gemeinsam mit Ihnen"], ["Passende Lösung und nächste Schritte klären", "Abgestimmt auf Ihre Liegenschaft"]]],
+    ["Notfall", [["Anrufen: +41 78 783 38 34", "Mo–Fr, 7–17 Uhr"], ["Dringlichkeit und Termin besprechen", "Wann wir bei Ihnen sein können"]]],
+  ];
+  const tabs = document.querySelector(".tabs");
+  const rows = document.querySelector(".rows");
+  const show = (i) => {
+    tabs.querySelectorAll(".tab").forEach((t, j) => { t.setAttribute("aria-selected", i === j); t.tabIndex = i === j ? 0 : -1; });
+    rows.replaceChildren(...DATA[i][1].map(([t, s], j) => {
+      const li = document.getElementById(j ? "icon-next" : "icon-ok").content.firstElementChild.cloneNode(true);
+      const small = document.createElement("small");
+      small.textContent = s;
+      li.querySelector("span").append(t, small);
+      return li;
+    }));
+  };
+  DATA.forEach(([name], i) => {
+    const b = document.createElement("button");
+    b.type = "button"; b.className = "tab"; b.role = "tab"; b.textContent = name;
+    b.setAttribute("aria-controls", "panel");
+    b.addEventListener("click", () => show(i));
+    b.addEventListener("keydown", (e) => {
+      const d = e.key === "ArrowRight" ? 1 : e.key === "ArrowLeft" ? -1 : 0;
+      if (!d) return;
+      const n = (i + d + DATA.length) % DATA.length;
+      show(n); tabs.children[n].focus();
+    });
+    tabs.append(b);
+  });
+  show(0);
+
+  // Klick auf eine Leistung wählt sie im Formular vor
+  const form = document.getElementById("form");
+  document.querySelectorAll("[data-leistung]").forEach((a) => a.addEventListener("click", () => { form.leistung.value = a.dataset.leistung; }));
+  form.addEventListener("submit", (e) => {
+    e.preventDefault();
+    const bad = [...form.elements].filter((f) => f.name && !f.checkValidity());
+    [...form.elements].forEach((f) => f.name && f.setAttribute("aria-invalid", bad.includes(f)));
+    form.querySelector(".status").textContent = bad.length
+      ? "Bitte füllen Sie die markierten Felder aus. Die Postleitzahl hat vier Ziffern."
+      : "Testversion: Die Anfrage wird hier nicht gesendet. Auf der echten Seite funktioniert das Formular.";
+    if (bad.length) bad[0].focus();
+  });
+
+  // Sanftes Einblenden beim Scrollen
+  const els = document.querySelectorAll(".reveal");
+  if ("IntersectionObserver" in window) {
+    const io = new IntersectionObserver((en) => en.forEach((x) => { if (x.isIntersecting) { x.target.classList.add("in"); io.unobserve(x.target); } }), { rootMargin: "0px 0px -8% 0px" });
+    els.forEach((el) => io.observe(el));
+  } else {
+    els.forEach((el) => el.classList.add("in"));
+  }
+}
+</script>
+</body>
+</html>
