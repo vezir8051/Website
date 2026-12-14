@@ -33,7 +33,7 @@ img{display:block;max-width:100%;height:auto}
 .nav{position:fixed;z-index:10;top:16px;left:50%;translate:-50% 0;width:min(900px,100% - 24px);height:56px;
   display:flex;align-items:center;gap:8px;padding:0 6px 0 10px;background:#000;color:#fff;border-radius:28px}
 .brand{display:flex;align-items:center;gap:8px;padding:0 8px;font-weight:700;letter-spacing:-.02em;white-space:nowrap}
-.brand span{display:grid;place-items:center;width:30px;height:30px;border-radius:50%;background:#fff;color:var(--blue);font-size:12px;letter-spacing:-.04em}
+.brand img{height:46px;width:auto;filter:brightness(0) invert(1)}
 .links{display:flex;gap:28px;margin:0 auto;font-size:15px;font-weight:500}
 .links a{padding:14px 0;transition:opacity .2s}
 .links a:hover{opacity:.65}
@@ -186,7 +186,7 @@ footer nav{display:flex;flex-wrap:wrap;gap:8px 24px}
 <body>
 
 <nav class="nav" aria-label="Hauptnavigation">
-  <a href="#top" class="brand"><span aria-hidden="true">TP</span>ThermoPartner</a>
+  <a href="#top" class="brand"><img src="logo.svg" alt="ThermoPartner GmbH – nach oben" width="70" height="40"></a>
   <div class="links">
     <a href="#leistungen">Leistungen</a><a href="#ablauf">Ablauf</a><a href="#ueber-uns">Über uns</a><a href="#faq">Fragen</a>
   </div>
