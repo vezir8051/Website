@@ -13,8 +13,10 @@
 <style>
 :root{
   color-scheme:light;
-  --ink:#0b0f17;--soft:#4a5262;--muted:#8a919d;--line:#e6e8ec;--bg:#fff;--tint:#f4f5f7;
-  --blue:#1347ae;--blue-hover:#0e3788;--ok:#1f8a3b;--warn:#e0941b;
+  /* Farben aus dem Logo: Schwarz und Blau, dazu Grautöne */
+  --ink:#0b0f17;--soft:#4a5262;--muted:#8a919d;--line:#e6e8ec;--field:#b9bec7;--bg:#fff;--tint:#f4f5f7;
+  --blue:#1347ae;--blue-hover:#0e3788;--blue-light:#9dbcf5;
+  --shadow:rgba(11,15,23,.1);--on-dark:rgba(255,255,255,.75);--line-dark:rgba(255,255,255,.2);
   --page:min(1240px,100% - 2*clamp(18px,4vw,56px));
   --ease:cubic-bezier(.22,1,.36,1);
 }
@@ -31,7 +33,7 @@ img{display:block;max-width:100%;height:auto}
 
 /* Menüleiste: schwarze Pille */
 .nav{position:fixed;z-index:10;top:16px;left:50%;translate:-50% 0;width:min(900px,100% - 24px);height:56px;
-  display:flex;align-items:center;gap:8px;padding:0 6px 0 10px;background:#fff;color:var(--ink);border-radius:28px;box-shadow:0 0 0 1px var(--line),0 6px 24px rgba(5,15,35,.08)}
+  display:flex;align-items:center;gap:8px;padding:0 6px 0 10px;background:#fff;color:var(--ink);border-radius:28px;box-shadow:0 0 0 1px var(--line),0 6px 24px var(--shadow)}
 .brand{display:flex;align-items:center;gap:8px;padding:0 8px;font-weight:700;letter-spacing:-.02em;white-space:nowrap}
 .brand img{height:46px;width:auto}
 .links{display:flex;gap:28px;margin:0 auto;font-size:15px;font-weight:500}
@@ -43,7 +45,7 @@ img{display:block;max-width:100%;height:auto}
 .burger i{display:block;height:2px;background:var(--ink);border-radius:1px;transition:transform .22s}
 .nav.open .burger i:first-child{transform:translateY(3.5px) rotate(45deg)}
 .nav.open .burger i:last-child{transform:translateY(-3.5px) rotate(-45deg)}
-.menu{position:absolute;top:calc(100% + 8px);right:0;min-width:230px;padding:10px;display:flex;flex-direction:column;background:#fff;border-radius:20px;box-shadow:0 0 0 1px var(--line),0 12px 32px rgba(5,15,35,.12);
+.menu{position:absolute;top:calc(100% + 8px);right:0;min-width:230px;padding:10px;display:flex;flex-direction:column;background:#fff;border-radius:20px;box-shadow:0 0 0 1px var(--line),0 12px 32px var(--shadow);
   opacity:0;translate:0 -6px;pointer-events:none;transition:opacity .2s,translate .2s}
 .nav.open .menu{opacity:1;translate:0 0;pointer-events:auto}
 .menu a{padding:12px 14px;border-radius:12px;font-weight:500}
@@ -56,15 +58,14 @@ img{display:block;max-width:100%;height:auto}
 h1{font-size:clamp(36px,5.4vw,72px);letter-spacing:-.055em;line-height:1.04;text-wrap:balance}
 .hero-sub{margin:22px auto 0;max-width:34em;font-size:clamp(16px,1.3vw,19px);color:var(--soft);letter-spacing:-.02em;text-wrap:balance}
 .hero-btns{margin-top:32px;display:flex;flex-wrap:wrap;justify-content:center;align-items:center;gap:12px 20px}
-.btn{display:inline-flex;align-items:center;gap:10px;height:48px;padding:0 24px;border:0;border-radius:24px;background:#000;color:#fff;font:inherit;font-size:16px;font-weight:600;cursor:pointer;transition:background-color .2s}
-.btn:hover{background:#222}
-.btn-blue{background:var(--blue)}.btn-blue:hover{background:var(--blue-hover)}
+.btn{display:inline-flex;align-items:center;gap:10px;height:48px;padding:0 24px;border:0;border-radius:24px;background:var(--blue);color:#fff;font:inherit;font-size:16px;font-weight:600;cursor:pointer;transition:background-color .2s}
+.btn:hover{background:var(--blue-hover)}
 .tel{font-weight:600;border-bottom:1.5px solid currentColor;padding:4px 0}
 
 /* Blaues Band mit Karte */
 .band{position:relative;background:var(--blue);height:clamp(280px,42vh,420px);overflow:hidden}
 .card{position:absolute;left:50%;top:clamp(36px,7vh,64px);translate:-50% 0;width:min(620px,100% - 32px);
-  background:#f4f5f7;border-radius:18px;padding:22px 20px 20px;box-shadow:0 0 0 1px rgba(255,255,255,.55),0 24px 64px rgba(3,20,60,.25)}
+  background:var(--tint);border-radius:18px;padding:22px 20px 20px;box-shadow:0 24px 64px rgba(11,15,23,.25)}
 .card-kicker{font-size:14px;color:var(--soft);letter-spacing:-.02em}
 .card-title{margin-top:6px;font-size:23px;font-weight:400;letter-spacing:-.045em}
 .card-meta{margin-top:8px;font-size:14px;color:var(--muted)}
@@ -77,14 +78,14 @@ h1{font-size:clamp(36px,5.4vw,72px);letter-spacing:-.055em;line-height:1.04;text
 .rows{margin-top:10px;display:grid;gap:8px;list-style:none;padding:0}
 .rows li{display:grid;grid-template-columns:20px 1fr;gap:10px;align-items:start;padding:10px 12px;border:1px solid var(--line);border-radius:10px;font-size:15px;line-height:1.35}
 .rows small{display:block;margin-top:2px;font-size:13px;color:var(--muted)}
-.dot{width:18px;height:18px;margin-top:1px}
+.dot{width:18px;height:18px;margin-top:1px;color:var(--blue)}
 
 /* Abschnitte */
 .section{padding:clamp(64px,9vw,120px) 0}
 .section h2{font-size:clamp(30px,4vw,52px);max-width:16em}
 .lead{margin-top:16px;max-width:36em;color:var(--soft)}
 .dark{background:var(--ink);color:#fff}
-.dark .lead{color:rgba(255,255,255,.75)}
+.dark .lead{color:var(--on-dark)}
 .tint{background:var(--tint)}
 
 /* Leistungen als Liste */
@@ -99,16 +100,16 @@ h1{font-size:clamp(36px,5.4vw,72px);letter-spacing:-.055em;line-height:1.04;text
 .svc a:hover .arr svg,.svc a:focus-visible .arr svg{rotate:-45deg}
 .svc .urgent{grid-column:1/-1;margin-top:24px;border:0}
 .svc .urgent a{padding:28px clamp(20px,3vw,36px);background:var(--blue);color:#fff;border-radius:18px}
-.svc .urgent p{color:rgba(255,255,255,.82)}
-.svc .urgent .arr{border-color:rgba(255,255,255,.4)}
+.svc .urgent p{color:var(--on-dark)}
+.svc .urgent .arr{border-color:var(--line-dark)}
 .svc .urgent a:hover .arr{background:#fff;color:var(--blue);border-color:#fff}
 
 /* Ablauf */
 .steps{margin-top:48px;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:32px;list-style:none;padding:0;counter-reset:s}
-.steps li{counter-increment:s;padding-top:20px;border-top:1px solid rgba(255,255,255,.22)}
-.steps li::before{content:counter(s);display:block;font-size:44px;font-weight:300;line-height:1;color:#9dbcf5}
+.steps li{counter-increment:s;padding-top:20px;border-top:1px solid var(--line-dark)}
+.steps li::before{content:counter(s);display:block;font-size:44px;font-weight:300;line-height:1;color:var(--blue-light)}
 .steps h3{margin-top:18px;font-size:21px;letter-spacing:-.02em}
-.steps p{margin-top:8px;font-size:16px;color:rgba(255,255,255,.75)}
+.steps p{margin-top:8px;font-size:16px;color:var(--on-dark)}
 
 /* Über uns */
 .about{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr);gap:clamp(32px,6vw,96px);align-items:start}
@@ -130,14 +131,14 @@ h1{font-size:clamp(36px,5.4vw,72px);letter-spacing:-.055em;line-height:1.04;text
 /* Kontakt */
 .contact{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.15fr);gap:clamp(32px,5vw,72px)}
 .clist{margin-top:32px}
-.clist div{display:grid;grid-template-columns:100px minmax(0,1fr);gap:12px;padding:14px 0;border-top:1px solid rgba(255,255,255,.18);overflow-wrap:anywhere}
-.clist dt{color:rgba(255,255,255,.6)}
+.clist div{display:grid;grid-template-columns:100px minmax(0,1fr);gap:12px;padding:14px 0;border-top:1px solid var(--line-dark);overflow-wrap:anywhere}
+.clist dt{color:var(--on-dark)}
 form{background:#fff;color:var(--ink);border-radius:18px;padding:clamp(22px,3vw,32px)}
 form h3{font-size:24px}
 .fgrid{margin-top:20px;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
 .fgrid label{display:grid;gap:6px;font-size:14.5px;font-weight:500}
 .fgrid .full{grid-column:1/-1}
-input,select,textarea{width:100%;min-height:48px;padding:10px 14px;font:inherit;font-size:16px;color:var(--ink);background:#fff;border:1px solid #b9bec7;border-radius:12px}
+input,select,textarea{width:100%;min-height:48px;padding:10px 14px;font:inherit;font-size:16px;color:var(--ink);background:#fff;border:1px solid var(--field);border-radius:12px}
 textarea{resize:vertical}
 input:focus-visible,select:focus-visible,textarea:focus-visible{outline:2px solid var(--blue);outline-offset:0;border-color:var(--blue)}
 form .btn{margin-top:22px}
@@ -217,8 +218,8 @@ footer nav{display:flex;flex-wrap:wrap;gap:8px 24px}
       <div class="panel" role="tabpanel" id="panel">
         <h3>Nächste Schritte</h3>
         <ul class="rows"></ul>
-        <template id="icon-ok"><li><svg class="dot" viewBox="0 0 18 18" aria-hidden="true"><circle cx="9" cy="9" r="9" fill="#1f8a3b"/><path d="M5.3 9.2 7.8 11.6 12.7 6.7" stroke="#fff" stroke-width="1.7" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg><span></span></li></template>
-        <template id="icon-next"><li><svg class="dot" viewBox="0 0 18 18" aria-hidden="true"><circle cx="9" cy="9" r="9" fill="#1347ae"/><path d="M7.5 5.5 11 9l-3.5 3.5" stroke="#fff" stroke-width="1.7" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg><span></span></li></template>
+        <template id="icon-ok"><li><svg class="dot" viewBox="0 0 18 18" aria-hidden="true"><circle cx="9" cy="9" r="9" fill="currentColor"/><path d="M5.3 9.2 7.8 11.6 12.7 6.7" stroke="#fff" stroke-width="1.7" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg><span></span></li></template>
+        <template id="icon-next"><li><svg class="dot" viewBox="0 0 18 18" aria-hidden="true"><circle cx="9" cy="9" r="8.25" fill="none" stroke="currentColor" stroke-width="1.5"/><path d="M7.5 5.5 11 9l-3.5 3.5" stroke="currentColor" stroke-width="1.7" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg><span></span></li></template>
       </div>
     </div>
   </div>
@@ -304,7 +305,7 @@ footer nav{display:flex;flex-wrap:wrap;gap:8px 24px}
           </select></label>
           <label class="full">Ihre Nachricht*<textarea name="nachricht" required rows="4"></textarea></label>
         </div>
-        <button type="submit" class="btn btn-blue">Anfrage senden</button>
+        <button type="submit" class="btn">Anfrage senden</button>
         <p class="status" role="status" aria-live="polite"></p>
       </form>
     </div>
