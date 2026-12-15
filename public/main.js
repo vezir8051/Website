@@ -16,7 +16,7 @@
     ["Reparatur", [["Ursache der Störung prüfen", "Bevor wir etwas ersetzen"], ["Reparaturmöglichkeiten erklären", "Mit voraussichtlichen Kosten"]]],
     ["Wartung", [["Zustand der Heizung prüfen", "Vor Ort bei Ihnen"], ["Nötige Wartungsarbeiten besprechen", "Umfang vor Beginn vereinbart"]]],
     ["Ersatz", [["Bestehende Anlage beurteilen", "Gemeinsam mit Ihnen"], ["Passende Lösung und nächste Schritte klären", "Abgestimmt auf Ihre Liegenschaft"]]],
-    ["Notfall", [["Anrufen: +41 78 783 38 34", "Mo–Fr, 7–17 Uhr"], ["Dringlichkeit und Termin besprechen", "Wann wir bei Ihnen sein können"]]],
+    ["Notfall", [["Anrufen: +41\u00a078\u00a0783\u00a038\u00a034", "Mo–Fr, 7–17 Uhr"], ["Dringlichkeit und Termin besprechen", "Wann wir bei Ihnen sein können"]]],
   ];
   const tabs = document.querySelector(".tabs");
   const rows = document.querySelector(".rows");

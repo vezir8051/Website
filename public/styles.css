@@ -15,7 +15,8 @@ html{scroll-padding-top:96px}
 @media (prefers-reduced-motion:no-preference){html{scroll-behavior:smooth}}
 body{margin:0;background:var(--bg);color:var(--ink);font:400 17px/1.55 var(--font);-webkit-font-smoothing:antialiased;overflow-x:clip}
 h1,h2,h3,p,dl,dd,ol{margin:0;padding:0}
-h1,h2,h3{font-weight:500;letter-spacing:-.035em;line-height:1.08}
+h1,h2,h3{font-weight:500;letter-spacing:-.035em;line-height:1.08;text-wrap:balance}
+.nw{white-space:nowrap}
 a{color:inherit;text-decoration:none}
 img{display:block;max-width:100%;height:auto}
 :focus-visible{outline:2px solid var(--blue);outline-offset:3px;border-radius:6px}
@@ -43,8 +44,8 @@ img{display:block;max-width:100%;height:auto}
 .menu .menu-cta{margin-top:6px;background:var(--blue);color:#fff;text-align:center;border-radius:22px;font-weight:600}
 
 /* Startbereich */
-.hero{min-height:100svh;display:grid;grid-template-rows:1fr auto;padding-top:96px}
-.hero-copy{align-self:center;text-align:center;padding:clamp(40px,8vh,90px) 16px clamp(32px,5vh,56px)}
+.hero{padding-top:88px}
+.hero-copy{text-align:center;padding:clamp(56px,9vh,110px) 16px clamp(48px,7vh,88px)}
 h1{font-size:clamp(36px,5.4vw,72px);letter-spacing:-.055em;line-height:1.04;text-wrap:balance}
 .hero-sub{margin:22px auto 0;max-width:34em;font-size:clamp(16px,1.3vw,19px);color:var(--soft);letter-spacing:-.02em;text-wrap:balance}
 .hero-btns{margin-top:32px;display:flex;flex-wrap:wrap;justify-content:center;align-items:center;gap:12px 20px}
@@ -53,8 +54,8 @@ h1{font-size:clamp(36px,5.4vw,72px);letter-spacing:-.055em;line-height:1.04;text
 .tel{font-weight:600;border-bottom:1.5px solid currentColor;padding:4px 0}
 
 /* Blaues Band mit Karte */
-.band{position:relative;background:var(--blue);height:clamp(280px,42vh,420px);overflow:hidden}
-.card{position:absolute;left:50%;top:clamp(36px,7vh,64px);translate:-50% 0;width:min(620px,100% - 32px);
+.band{background:var(--blue);padding:clamp(40px,6vw,72px) 16px}
+.card{width:min(620px,100%);margin-inline:auto;
   background:var(--tint);border-radius:18px;padding:22px 20px 20px;box-shadow:0 24px 64px rgba(11,15,23,.25)}
 .card-kicker{font-size:14px;color:var(--soft);letter-spacing:-.02em}
 .card-title{margin-top:6px;font-size:23px;font-weight:400;letter-spacing:-.045em}
@@ -149,13 +150,12 @@ footer nav{display:flex;flex-wrap:wrap;gap:8px 24px}
 @keyframes wipe{from{clip-path:inset(0 0 100% 0)}to{clip-path:inset(0 0 0 0)}}
 @keyframes drop{from{opacity:0;translate:-50% -10px}to{opacity:1;translate:-50% 0}}
 @keyframes rise{from{opacity:0;translate:0 16px}to{opacity:1;translate:0 0}}
-@keyframes rise-card{from{opacity:0;translate:-50% 24px}to{opacity:1;translate:-50% 0}}
 @media (prefers-reduced-motion:no-preference){
   .js .nav{animation:drop .62s var(--ease) .05s both}
   .js h1{animation:wipe .92s var(--ease) .3s both}
   .js .hero-sub{animation:rise .62s var(--ease) .62s both}
   .js .hero-btns{animation:rise .58s var(--ease) .78s both}
-  .js .card{animation:rise-card .94s var(--ease) .88s both}
+  .js .card{animation:rise .94s var(--ease) .88s both}
   .js .reveal{opacity:0;translate:0 20px;transition:opacity .8s var(--ease),translate .8s var(--ease)}
   .js .reveal.in{opacity:1;translate:0 0}
 }
@@ -164,7 +164,7 @@ footer nav{display:flex;flex-wrap:wrap;gap:8px 24px}
   .links,.nav-cta{display:none}
   .burger{display:flex}
   .svc,.steps,.about,.faq,.contact{grid-template-columns:minmax(0,1fr)}
-  .about img{aspect-ratio:4/3}
+  .about img{aspect-ratio:4/3;order:2}
 }
 @media (max-width:600px){
   .principles,.fgrid{grid-template-columns:minmax(0,1fr)}
