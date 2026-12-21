@@ -16,7 +16,7 @@
     ["Reparatur", [["Ursache der Störung prüfen", "Bevor wir etwas ersetzen"], ["Reparaturmöglichkeiten erklären", "Mit voraussichtlichen Kosten"]]],
     ["Wartung", [["Zustand der Heizung prüfen", "Vor Ort bei Ihnen"], ["Nötige Wartungsarbeiten besprechen", "Umfang vor Beginn vereinbart"]]],
     ["Ersatz", [["Bestehende Anlage beurteilen", "Gemeinsam mit Ihnen"], ["Passende Lösung und nächste Schritte klären", "Abgestimmt auf Ihre Liegenschaft"]]],
-    ["Notfall", [["Anrufen: +41\u00a078\u00a0783\u00a038\u00a034", "Mo–Fr, 7–17 Uhr"], ["Dringlichkeit und Termin besprechen", "Wann wir bei Ihnen sein können"]]],
+    ["Notfall", [["Kontaktieren Sie uns", "Formular oder info@thermopartner.ch"], ["Dringlichkeit und Termin besprechen", "Wann wir bei Ihnen sein können"]]],
   ];
   const tabs = document.querySelector(".tabs");
   const rows = document.querySelector(".rows");
@@ -81,7 +81,7 @@
         say("ok", "Vielen Dank. Wir haben Ihre Anfrage erhalten und melden uns bei Ihnen.");
       } catch (err) {
         console.error("Anfrage fehlgeschlagen:", err);
-        say("err", "Die Anfrage konnte nicht gesendet werden. Bitte rufen Sie uns an: +41 78 783 38 34.");
+        say("err", "Die Anfrage konnte nicht gesendet werden. Bitte schreiben Sie uns an info@thermopartner.ch.");
       } finally {
         btn.disabled = false;
       }
