@@ -1,0 +1,87 @@
+<!-- wp:paragraph {"style":{"color":{"text":"#4a5262"}}} -->
+<p class="has-text-color" style="color:#4a5262">Stand: Dezember 2026</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:heading -->
+<h2 class="wp-block-heading" id="impressum">Impressum</h2>
+<!-- /wp:heading -->
+
+<!-- wp:paragraph -->
+<p>ThermoPartner GmbH<br>Roswiesenstrasse 149<br>8051 Zürich<br>Schweiz</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p>E-Mail: <a href="mailto:info@thermopartner.ch">info@thermopartner.ch</a><br>Telefon: <a href="tel:+41787833834">+41 78 783 38 34</a></p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p>Vertretungsberechtigte Person: Vezir Hadzi</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:heading {"level":3} -->
+<h3 class="wp-block-heading">Haftung</h3>
+<!-- /wp:heading -->
+
+<!-- wp:paragraph -->
+<p>Wir prüfen die Inhalte dieser Website sorgfältig. Für ihre Richtigkeit, Vollständigkeit und Aktualität übernehmen wir dennoch keine Gewähr. Angaben zu Leistungen und Abläufen sind unverbindlich; verbindlich ist erst eine schriftliche Offerte.</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:heading -->
+<h2 class="wp-block-heading" id="datenschutz">Datenschutzerklärung</h2>
+<!-- /wp:heading -->
+
+<!-- wp:paragraph -->
+<p>Diese Erklärung beschreibt, welche Personendaten wir über diese Website bearbeiten. Sie richtet sich nach dem Schweizer Datenschutzgesetz (DSG).</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:heading {"level":3} -->
+<h3 class="wp-block-heading">Verantwortliche Stelle</h3>
+<!-- /wp:heading -->
+
+<!-- wp:paragraph -->
+<p>Verantwortlich ist die ThermoPartner GmbH (Adresse siehe Impressum). Fragen zum Datenschutz senden Sie an <a href="mailto:info@thermopartner.ch">info@thermopartner.ch</a>.</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:heading {"level":3} -->
+<h3 class="wp-block-heading">Hosting bei WordPress.com</h3>
+<!-- /wp:heading -->
+
+<!-- wp:paragraph -->
+<p>Die Website läuft bei WordPress.com, einem Dienst der Automattic Inc., San Francisco, USA. Beim Aufruf der Website verarbeitet Automattic technisch notwendige Daten, etwa Ihre IP-Adresse, Datum und Uhrzeit, die aufgerufene Seite und Angaben zu Ihrem Browser. Diese Daten werden gebraucht, um die Website auszuliefern und vor Missbrauch zu schützen. Dabei können Daten in die USA übermittelt werden. Automattic stützt sich dafür auf die Standardvertragsklauseln und das Swiss-U.S. Data Privacy Framework.</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:heading {"level":3} -->
+<h3 class="wp-block-heading">Cookies und Statistik</h3>
+<!-- /wp:heading -->
+
+<!-- wp:paragraph -->
+<p>WordPress.com kann Cookies setzen, die für den Betrieb der Website nötig sind. Zudem erstellt WordPress.com eine Besucherstatistik (Jetpack Stats), die uns zeigt, welche Seiten wie oft aufgerufen werden. Die Statistik zeigt uns keine Namen oder vollständigen IP-Adressen. Werbung schalten wir nicht.</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:heading {"level":3} -->
+<h3 class="wp-block-heading">Kontaktformular</h3>
+<!-- /wp:heading -->
+
+<!-- wp:paragraph -->
+<p>Wenn Sie uns über das Formular schreiben, speichern wir Ihre Angaben: Name, E-Mail, Telefonnummer (freiwillig), Postleitzahl, gewünschte Leistung, Wunschtermin (freiwillig), Art der Liegenschaft und Ihre Nachricht. Die Anfrage wird bei WordPress.com gespeichert und uns per E-Mail zugestellt. Zum Schutz vor Spam prüft der Dienst Akismet (ebenfalls Automattic) die Angaben und Ihre IP-Adresse.</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p>Wir verwenden diese Daten nur, um Ihre Anfrage zu beantworten und einen allfälligen Auftrag vorzubereiten. Kommt kein Auftrag zustande, löschen wir die Anfrage spätestens nach 12 Monaten. Bei einem Auftrag bewahren wir die Daten so lange auf, wie es gesetzliche Aufbewahrungspflichten verlangen.</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:heading {"level":3} -->
+<h3 class="wp-block-heading">Ihre Rechte</h3>
+<!-- /wp:heading -->
+
+<!-- wp:paragraph -->
+<p>Sie können jederzeit Auskunft über Ihre gespeicherten Daten verlangen und deren Berichtigung oder Löschung beantragen. Schreiben Sie uns dazu an <a href="mailto:info@thermopartner.ch">info@thermopartner.ch</a>. Sind Sie mit unserer Antwort nicht einverstanden, können Sie sich an den EDÖB wenden (<a href="https://www.edoeb.admin.ch">www.edoeb.admin.ch</a>).</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:heading {"level":3} -->
+<h3 class="wp-block-heading">Änderungen</h3>
+<!-- /wp:heading -->
+
+<!-- wp:paragraph -->
+<p>Wir passen diese Erklärung an, wenn sich die Website oder die Rechtslage ändert. Es gilt die hier veröffentlichte Fassung.</p>
+<!-- /wp:paragraph -->

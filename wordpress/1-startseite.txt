@@ -1,0 +1,359 @@
+<!-- wp:group {"tagName":"section","align":"full","style":{"spacing":{"padding":{"top":"clamp(56px,8vw,96px)","bottom":"clamp(56px,8vw,96px)","left":"16px","right":"16px"},"margin":{"top":"0","bottom":"0"}}},"layout":{"type":"constrained","contentSize":"1200px"}} -->
+<section id="top" class="wp-block-group alignfull" style="margin-top:0;margin-bottom:0;padding-top:clamp(56px,8vw,96px);padding-right:16px;padding-bottom:clamp(56px,8vw,96px);padding-left:16px"><!-- wp:heading {"level":1,"style":{"typography":{"fontSize":"clamp(2.2rem,5vw,3.6rem)"}}} -->
+<h1 class="wp-block-heading has-custom-font-size" style="font-size:clamp(2.2rem,5vw,3.6rem)">Heizungsservice in Zürich, klar abgesprochen.</h1>
+<!-- /wp:heading -->
+
+<!-- wp:paragraph {"style":{"color":{"text":"#4a5262"},"typography":{"fontSize":"1.15rem"}}} -->
+<p class="has-text-color has-custom-font-size" style="color:#4a5262;font-size:1.15rem">Reparatur, Wartung und Heizungsersatz für Privathaushalte und Liegenschaften. Vor Beginn kennen Sie Umfang und voraussichtliche Kosten.</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:buttons -->
+<div class="wp-block-buttons"><!-- wp:button {"style":{"color":{"background":"#1347ae","text":"#ffffff"},"border":{"radius":"8px"}}} -->
+<div class="wp-block-button"><a class="wp-block-button__link has-text-color has-background wp-element-button" href="#kontakt" style="border-radius:8px;color:#ffffff;background-color:#1347ae">Kontaktieren Sie uns</a></div>
+<!-- /wp:button --></div>
+<!-- /wp:buttons --></section>
+<!-- /wp:group -->
+
+<!-- wp:group {"align":"full","style":{"color":{"background":"#1347ae"},"spacing":{"padding":{"top":"clamp(40px,6vw,72px)","bottom":"clamp(40px,6vw,72px)","left":"16px","right":"16px"},"margin":{"top":"0","bottom":"0"}}},"layout":{"type":"constrained","contentSize":"760px"}} -->
+<div class="wp-block-group has-background alignfull" style="background-color:#1347ae;margin-top:0;margin-bottom:0;padding-top:clamp(40px,6vw,72px);padding-right:16px;padding-bottom:clamp(40px,6vw,72px);padding-left:16px"><!-- wp:group {"style":{"color":{"text":"#0b0f17","background":"#ffffff"},"border":{"radius":"14px"},"spacing":{"padding":{"top":"32px","right":"32px","bottom":"32px","left":"32px"}}},"layout":{"type":"constrained"}} -->
+<div class="wp-block-group has-text-color has-background" style="border-radius:14px;color:#0b0f17;background-color:#ffffff;padding-top:32px;padding-right:32px;padding-bottom:32px;padding-left:32px"><!-- wp:paragraph {"style":{"color":{"text":"#4a5262"}}} -->
+<p class="has-text-color" style="color:#4a5262">ThermoPartner GmbH · Roswiesenstrasse 149, 8051 Zürich</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:heading -->
+<h2 class="wp-block-heading">So läuft Ihr Auftrag</h2>
+<!-- /wp:heading -->
+
+<!-- wp:paragraph {"style":{"color":{"text":"#4a5262"}}} -->
+<p class="has-text-color" style="color:#4a5262">Mo–Fr, 7–17 Uhr · Stadt und Region Zürich</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:columns -->
+<div class="wp-block-columns"><!-- wp:column -->
+<div class="wp-block-column"><!-- wp:heading {"level":4} -->
+<h4 class="wp-block-heading">Reparatur</h4>
+<!-- /wp:heading -->
+
+<!-- wp:list -->
+<ul class="wp-block-list"><!-- wp:list-item -->
+<li>Ursache der Störung prüfen, bevor wir etwas ersetzen</li>
+<!-- /wp:list-item -->
+<!-- wp:list-item -->
+<li>Reparaturmöglichkeiten erklären, mit voraussichtlichen Kosten</li>
+<!-- /wp:list-item --></ul>
+<!-- /wp:list -->
+
+<!-- wp:heading {"level":4} -->
+<h4 class="wp-block-heading">Ersatz</h4>
+<!-- /wp:heading -->
+
+<!-- wp:list -->
+<ul class="wp-block-list"><!-- wp:list-item -->
+<li>Bestehende Anlage gemeinsam mit Ihnen beurteilen</li>
+<!-- /wp:list-item -->
+<!-- wp:list-item -->
+<li>Passende Lösung für Ihre Liegenschaft klären</li>
+<!-- /wp:list-item --></ul>
+<!-- /wp:list --></div>
+<!-- /wp:column -->
+
+<!-- wp:column -->
+<div class="wp-block-column"><!-- wp:heading {"level":4} -->
+<h4 class="wp-block-heading">Wartung</h4>
+<!-- /wp:heading -->
+
+<!-- wp:list -->
+<ul class="wp-block-list"><!-- wp:list-item -->
+<li>Zustand der Heizung vor Ort prüfen</li>
+<!-- /wp:list-item -->
+<!-- wp:list-item -->
+<li>Nötige Wartungsarbeiten besprechen, Umfang vor Beginn vereinbart</li>
+<!-- /wp:list-item --></ul>
+<!-- /wp:list -->
+
+<!-- wp:heading {"level":4} -->
+<h4 class="wp-block-heading">Notfall</h4>
+<!-- /wp:heading -->
+
+<!-- wp:list -->
+<ul class="wp-block-list"><!-- wp:list-item -->
+<li>Kontaktieren Sie uns über das Formular oder <a href="mailto:info@thermopartner.ch">info@thermopartner.ch</a></li>
+<!-- /wp:list-item -->
+<!-- wp:list-item -->
+<li>Dringlichkeit besprechen und wann wir bei Ihnen sein können</li>
+<!-- /wp:list-item --></ul>
+<!-- /wp:list --></div>
+<!-- /wp:column --></div>
+<!-- /wp:columns --></div>
+<!-- /wp:group --></div>
+<!-- /wp:group -->
+
+<!-- wp:group {"tagName":"section","align":"full","style":{"spacing":{"padding":{"top":"clamp(56px,8vw,96px)","bottom":"clamp(56px,8vw,96px)","left":"16px","right":"16px"},"margin":{"top":"0","bottom":"0"}}},"layout":{"type":"constrained","contentSize":"1200px"}} -->
+<section id="leistungen" class="wp-block-group alignfull" style="margin-top:0;margin-bottom:0;padding-top:clamp(56px,8vw,96px);padding-right:16px;padding-bottom:clamp(56px,8vw,96px);padding-left:16px"><!-- wp:heading -->
+<h2 class="wp-block-heading">Was wir für Ihre Heizung tun.</h2>
+<!-- /wp:heading -->
+
+<!-- wp:group {"layout":{"type":"grid","minimumColumnWidth":"20rem"}} -->
+<div class="wp-block-group"><!-- wp:group {"style":{"color":{"background":"#ffffff"},"border":{"color":"#e6e8ec","width":"1px","radius":"12px"},"spacing":{"padding":{"top":"24px","right":"24px","bottom":"24px","left":"24px"}}},"layout":{"type":"constrained"}} -->
+<div class="wp-block-group has-background has-border-color" style="border-color:#e6e8ec;border-width:1px;border-radius:12px;background-color:#ffffff;padding-top:24px;padding-right:24px;padding-bottom:24px;padding-left:24px"><!-- wp:heading {"level":3} -->
+<h3 class="wp-block-heading">Heizungsreparatur</h3>
+<!-- /wp:heading -->
+
+<!-- wp:paragraph -->
+<p>Bei Störungen prüfen wir die Ursache, erklären die Reparaturmöglichkeiten und besprechen das weitere Vorgehen.</p>
+<!-- /wp:paragraph --></div>
+<!-- /wp:group -->
+
+<!-- wp:group {"style":{"color":{"background":"#ffffff"},"border":{"color":"#e6e8ec","width":"1px","radius":"12px"},"spacing":{"padding":{"top":"24px","right":"24px","bottom":"24px","left":"24px"}}},"layout":{"type":"constrained"}} -->
+<div class="wp-block-group has-background has-border-color" style="border-color:#e6e8ec;border-width:1px;border-radius:12px;background-color:#ffffff;padding-top:24px;padding-right:24px;padding-bottom:24px;padding-left:24px"><!-- wp:heading {"level":3} -->
+<h3 class="wp-block-heading">Heizungswartung</h3>
+<!-- /wp:heading -->
+
+<!-- wp:paragraph -->
+<p>Wir prüfen den Zustand Ihrer Heizung und besprechen die Wartungsarbeiten, die Ihre Anlage braucht.</p>
+<!-- /wp:paragraph --></div>
+<!-- /wp:group -->
+
+<!-- wp:group {"style":{"color":{"background":"#ffffff"},"border":{"color":"#e6e8ec","width":"1px","radius":"12px"},"spacing":{"padding":{"top":"24px","right":"24px","bottom":"24px","left":"24px"}}},"layout":{"type":"constrained"}} -->
+<div class="wp-block-group has-background has-border-color" style="border-color:#e6e8ec;border-width:1px;border-radius:12px;background-color:#ffffff;padding-top:24px;padding-right:24px;padding-bottom:24px;padding-left:24px"><!-- wp:heading {"level":3} -->
+<h3 class="wp-block-heading">Heizungsservice</h3>
+<!-- /wp:heading -->
+
+<!-- wp:paragraph -->
+<p>Wir begleiten Sie bei Fragen zum Betrieb und zur Betreuung Ihrer Heizungsanlage.</p>
+<!-- /wp:paragraph --></div>
+<!-- /wp:group -->
+
+<!-- wp:group {"style":{"color":{"background":"#ffffff"},"border":{"color":"#e6e8ec","width":"1px","radius":"12px"},"spacing":{"padding":{"top":"24px","right":"24px","bottom":"24px","left":"24px"}}},"layout":{"type":"constrained"}} -->
+<div class="wp-block-group has-background has-border-color" style="border-color:#e6e8ec;border-width:1px;border-radius:12px;background-color:#ffffff;padding-top:24px;padding-right:24px;padding-bottom:24px;padding-left:24px"><!-- wp:heading {"level":3} -->
+<h3 class="wp-block-heading">Heizungsersatz</h3>
+<!-- /wp:heading -->
+
+<!-- wp:paragraph -->
+<p>Wir prüfen mit Ihnen die Möglichkeiten für einen Heizungsersatz und klären die nächsten Planungsschritte.</p>
+<!-- /wp:paragraph --></div>
+<!-- /wp:group -->
+
+<!-- wp:group {"style":{"color":{"background":"#ffffff"},"border":{"color":"#e6e8ec","width":"1px","radius":"12px"},"spacing":{"padding":{"top":"24px","right":"24px","bottom":"24px","left":"24px"}}},"layout":{"type":"constrained"}} -->
+<div class="wp-block-group has-background has-border-color" style="border-color:#e6e8ec;border-width:1px;border-radius:12px;background-color:#ffffff;padding-top:24px;padding-right:24px;padding-bottom:24px;padding-left:24px"><!-- wp:heading {"level":3} -->
+<h3 class="wp-block-heading">Wärmepumpen</h3>
+<!-- /wp:heading -->
+
+<!-- wp:paragraph -->
+<p>Wir klären, welche Anforderungen eine Wärmepumpe an Ihre Liegenschaft stellt und welche Schritte sinnvoll sind.</p>
+<!-- /wp:paragraph --></div>
+<!-- /wp:group -->
+
+<!-- wp:group {"style":{"color":{"background":"#f4f5f7"},"border":{"radius":"12px"},"spacing":{"padding":{"top":"24px","right":"24px","bottom":"24px","left":"24px"}}},"layout":{"type":"constrained"}} -->
+<div class="wp-block-group has-background" style="border-radius:12px;background-color:#f4f5f7;padding-top:24px;padding-right:24px;padding-bottom:24px;padding-left:24px"><!-- wp:heading {"level":3} -->
+<h3 class="wp-block-heading">Heizung ausgefallen?</h3>
+<!-- /wp:heading -->
+
+<!-- wp:paragraph -->
+<p>Kontaktieren Sie uns und schreiben Sie «dringend» in die Nachricht. Wir melden uns und besprechen, wann wir bei Ihnen sein können. <a href="#kontakt">Zum Formular</a></p>
+<!-- /wp:paragraph --></div>
+<!-- /wp:group --></div>
+<!-- /wp:group --></section>
+<!-- /wp:group -->
+
+<!-- wp:group {"tagName":"section","align":"full","style":{"color":{"text":"#ffffff","background":"#0b0f17"},"spacing":{"padding":{"top":"clamp(56px,8vw,96px)","bottom":"clamp(56px,8vw,96px)","left":"16px","right":"16px"},"margin":{"top":"0","bottom":"0"}}},"layout":{"type":"constrained","contentSize":"1200px"}} -->
+<section id="ablauf" class="wp-block-group has-text-color has-background alignfull" style="color:#ffffff;background-color:#0b0f17;margin-top:0;margin-bottom:0;padding-top:clamp(56px,8vw,96px);padding-right:16px;padding-bottom:clamp(56px,8vw,96px);padding-left:16px"><!-- wp:heading -->
+<h2 class="wp-block-heading">Drei Schritte. Eine Sorge weniger.</h2>
+<!-- /wp:heading -->
+
+<!-- wp:group {"layout":{"type":"grid","minimumColumnWidth":"20rem"}} -->
+<div class="wp-block-group"><!-- wp:group {"layout":{"type":"constrained"}} -->
+<div class="wp-block-group"><!-- wp:heading {"level":3} -->
+<h3 class="wp-block-heading">1. Schildern Sie Ihr Anliegen</h3>
+<!-- /wp:heading -->
+
+<!-- wp:paragraph -->
+<p>Nennen Sie uns die Angaben zur Liegenschaft und beschreiben Sie das Problem, gerne mit Fotos.</p>
+<!-- /wp:paragraph --></div>
+<!-- /wp:group -->
+
+<!-- wp:group {"layout":{"type":"constrained"}} -->
+<div class="wp-block-group"><!-- wp:heading {"level":3} -->
+<h3 class="wp-block-heading">2. Vorgehen gemeinsam klären</h3>
+<!-- /wp:heading -->
+
+<!-- wp:paragraph -->
+<p>Wir prüfen die Anlage, erklären die Möglichkeiten und vereinbaren mit Ihnen den Arbeitsumfang und die voraussichtlichen Kosten.</p>
+<!-- /wp:paragraph --></div>
+<!-- /wp:group -->
+
+<!-- wp:group {"layout":{"type":"constrained"}} -->
+<div class="wp-block-group"><!-- wp:heading {"level":3} -->
+<h3 class="wp-block-heading">3. Fachgerecht fertigstellen</h3>
+<!-- /wp:heading -->
+
+<!-- wp:paragraph -->
+<p>Wir führen die vereinbarten Arbeiten aus, prüfen die Heizung und erklären Ihnen die nächsten Wartungsschritte.</p>
+<!-- /wp:paragraph --></div>
+<!-- /wp:group --></div>
+<!-- /wp:group --></section>
+<!-- /wp:group -->
+
+<!-- wp:group {"tagName":"section","align":"full","style":{"spacing":{"padding":{"top":"clamp(56px,8vw,96px)","bottom":"clamp(56px,8vw,96px)","left":"16px","right":"16px"},"margin":{"top":"0","bottom":"0"}}},"layout":{"type":"constrained","contentSize":"1200px"}} -->
+<section id="ueber-uns" class="wp-block-group alignfull" style="margin-top:0;margin-bottom:0;padding-top:clamp(56px,8vw,96px);padding-right:16px;padding-bottom:clamp(56px,8vw,96px);padding-left:16px"><!-- wp:columns -->
+<div class="wp-block-columns"><!-- wp:column -->
+<div class="wp-block-column"><!-- wp:image {"sizeSlug":"large"} -->
+<figure class="wp-block-image size-large"><img alt="Heizungsfachmann bespricht mit einem Kunden die nächsten Schritte"/></figure>
+<!-- /wp:image --></div>
+<!-- /wp:column -->
+
+<!-- wp:column -->
+<div class="wp-block-column"><!-- wp:heading -->
+<h2 class="wp-block-heading">Ein guter Start beginnt mit Klarheit.</h2>
+<!-- /wp:heading -->
+
+<!-- wp:paragraph {"style":{"color":{"text":"#4a5262"},"typography":{"fontSize":"1.15rem"}}} -->
+<p class="has-text-color has-custom-font-size" style="color:#4a5262;font-size:1.15rem">ThermoPartner GmbH ist ein neues Unternehmen aus Zürich. Kundenstimmen haben wir noch keine. Dafür sagen wir Ihnen, woran Sie uns messen können.</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:group {"layout":{"type":"grid","minimumColumnWidth":"14rem"}} -->
+<div class="wp-block-group"><!-- wp:group {"layout":{"type":"constrained"}} -->
+<div class="wp-block-group"><!-- wp:heading {"level":3} -->
+<h3 class="wp-block-heading">Klare Absprachen</h3>
+<!-- /wp:heading -->
+
+<!-- wp:paragraph {"style":{"color":{"text":"#4a5262"}}} -->
+<p class="has-text-color" style="color:#4a5262">Vor Beginn besprechen wir den Arbeitsumfang und die voraussichtlichen Kosten.</p>
+<!-- /wp:paragraph --></div>
+<!-- /wp:group -->
+
+<!-- wp:group {"layout":{"type":"constrained"}} -->
+<div class="wp-block-group"><!-- wp:heading {"level":3} -->
+<h3 class="wp-block-heading">Sorgfältige Prüfung</h3>
+<!-- /wp:heading -->
+
+<!-- wp:paragraph {"style":{"color":{"text":"#4a5262"}}} -->
+<p class="has-text-color" style="color:#4a5262">Wir suchen die Ursache einer Störung, bevor wir etwas ersetzen.</p>
+<!-- /wp:paragraph --></div>
+<!-- /wp:group -->
+
+<!-- wp:group {"layout":{"type":"constrained"}} -->
+<div class="wp-block-group"><!-- wp:heading {"level":3} -->
+<h3 class="wp-block-heading">Durchdachte Planung</h3>
+<!-- /wp:heading -->
+
+<!-- wp:paragraph {"style":{"color":{"text":"#4a5262"}}} -->
+<p class="has-text-color" style="color:#4a5262">Beim Heizungsersatz prüfen wir gemeinsam, welche Lösung zur Liegenschaft passt.</p>
+<!-- /wp:paragraph --></div>
+<!-- /wp:group -->
+
+<!-- wp:group {"layout":{"type":"constrained"}} -->
+<div class="wp-block-group"><!-- wp:heading {"level":3} -->
+<h3 class="wp-block-heading">Verständliche Übergabe</h3>
+<!-- /wp:heading -->
+
+<!-- wp:paragraph {"style":{"color":{"text":"#4a5262"}}} -->
+<p class="has-text-color" style="color:#4a5262">Nach den Arbeiten erklären wir die Bedienung und beantworten offene Fragen.</p>
+<!-- /wp:paragraph --></div>
+<!-- /wp:group --></div>
+<!-- /wp:group --></div>
+<!-- /wp:column --></div>
+<!-- /wp:columns --></section>
+<!-- /wp:group -->
+
+<!-- wp:group {"tagName":"section","align":"full","style":{"color":{"background":"#f4f5f7"},"spacing":{"padding":{"top":"clamp(56px,8vw,96px)","bottom":"clamp(56px,8vw,96px)","left":"16px","right":"16px"},"margin":{"top":"0","bottom":"0"}}},"layout":{"type":"constrained","contentSize":"1200px"}} -->
+<section id="faq" class="wp-block-group has-background alignfull" style="background-color:#f4f5f7;margin-top:0;margin-bottom:0;padding-top:clamp(56px,8vw,96px);padding-right:16px;padding-bottom:clamp(56px,8vw,96px);padding-left:16px"><!-- wp:heading -->
+<h2 class="wp-block-heading">Gut informiert vor unserem Besuch.</h2>
+<!-- /wp:heading -->
+
+<!-- wp:paragraph {"style":{"color":{"text":"#4a5262"},"typography":{"fontSize":"1.15rem"}}} -->
+<p class="has-text-color has-custom-font-size" style="color:#4a5262;font-size:1.15rem">Zu Kosten, Einsatzgebiet und Notfällen.</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:details {"showContent":true} -->
+<details class="wp-block-details" open><summary>Welche Heizungsarbeiten bieten Sie an?</summary><!-- wp:paragraph -->
+<p>Heizungsservice, Wartung, Reparatur, Heizungsersatz und Wärmepumpen. Schildern Sie Ihr Anliegen, damit wir den passenden nächsten Schritt klären können.</p>
+<!-- /wp:paragraph --></details>
+<!-- /wp:details -->
+
+<!-- wp:details -->
+<details class="wp-block-details"><summary>Wie werden die Kosten ermittelt?</summary><!-- wp:paragraph -->
+<p>Die Kosten hängen vom Schaden, der Zugänglichkeit, den Ersatzteilen und dem Aufwand ab. Wir prüfen die Situation und besprechen Umfang und voraussichtliche Kosten, bevor wir die Arbeiten ausführen.</p>
+<!-- /wp:paragraph --></details>
+<!-- /wp:details -->
+
+<!-- wp:details -->
+<details class="wp-block-details"><summary>Begleiten Sie einen Heizungsersatz?</summary><!-- wp:paragraph -->
+<p>Ja. Wir prüfen mit Ihnen den Zustand der bestehenden Anlage, besprechen mögliche Lösungen für Ihre Liegenschaft und klären die nächsten Planungsschritte.</p>
+<!-- /wp:paragraph --></details>
+<!-- /wp:details -->
+
+<!-- wp:details -->
+<details class="wp-block-details"><summary>Welche Angaben brauchen Sie für eine Anfrage?</summary><!-- wp:paragraph -->
+<p>Hilfreich sind die Postleitzahl, die Art der Liegenschaft, das Heizsystem und eine kurze Beschreibung des Problems. Fotos der Anlage oder des Typenschilds helfen uns bei der Einschätzung.</p>
+<!-- /wp:paragraph --></details>
+<!-- /wp:details -->
+
+<!-- wp:details -->
+<details class="wp-block-details"><summary>Was tun bei einer dringenden Reparatur?</summary><!-- wp:paragraph -->
+<p>Kontaktieren Sie uns über das Formular oder an <a href="mailto:info@thermopartner.ch">info@thermopartner.ch</a> und schreiben Sie «dringend» dazu. Wir melden uns so rasch wie möglich.</p>
+<!-- /wp:paragraph --></details>
+<!-- /wp:details -->
+
+<!-- wp:details -->
+<details class="wp-block-details"><summary>Sind Sie auch in meiner Region tätig?</summary><!-- wp:paragraph -->
+<p>Wir sind in der Stadt Zürich und in der Region Zürich tätig. Nennen Sie uns Ihre Postleitzahl, dann klären wir die Anfahrt.</p>
+<!-- /wp:paragraph --></details>
+<!-- /wp:details --></section>
+<!-- /wp:group -->
+
+<!-- wp:group {"tagName":"section","align":"full","style":{"color":{"text":"#ffffff","background":"#0b0f17"},"elements":{"link":{"color":{"text":"#9dbcf5"}}},"spacing":{"padding":{"top":"clamp(56px,8vw,96px)","bottom":"clamp(56px,8vw,96px)","left":"16px","right":"16px"},"margin":{"top":"0","bottom":"0"}}},"layout":{"type":"constrained","contentSize":"1200px"}} -->
+<section id="kontakt" class="wp-block-group has-text-color has-background has-link-color alignfull" style="color:#ffffff;background-color:#0b0f17;margin-top:0;margin-bottom:0;padding-top:clamp(56px,8vw,96px);padding-right:16px;padding-bottom:clamp(56px,8vw,96px);padding-left:16px"><!-- wp:columns -->
+<div class="wp-block-columns"><!-- wp:column -->
+<div class="wp-block-column"><!-- wp:heading -->
+<h2 class="wp-block-heading">Ihre Anlaufstelle für Heizungsfragen.</h2>
+<!-- /wp:heading -->
+
+<!-- wp:paragraph {"style":{"color":{"text":"#ffffff"},"typography":{"fontSize":"1.15rem"}}} -->
+<p class="has-text-color has-custom-font-size" style="color:#ffffff;font-size:1.15rem">Beschreiben Sie Ihr Anliegen, nennen Sie den Standort der Liegenschaft und Ihren Wunschtermin.</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p><strong>E-Mail</strong><br><a href="mailto:info@thermopartner.ch">info@thermopartner.ch</a></p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p><strong>Erreichbar</strong><br>Mo–Fr, 7:00–17:00 Uhr</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p><strong>Adresse</strong><br>Roswiesenstrasse 149, 8051 Zürich</p>
+<!-- /wp:paragraph --></div>
+<!-- /wp:column -->
+
+<!-- wp:column -->
+<div class="wp-block-column"><!-- wp:group {"style":{"color":{"text":"#0b0f17","background":"#ffffff"},"border":{"radius":"14px"},"spacing":{"padding":{"top":"28px","right":"28px","bottom":"28px","left":"28px"}}},"layout":{"type":"constrained"}} -->
+<div class="wp-block-group has-text-color has-background" style="border-radius:14px;color:#0b0f17;background-color:#ffffff;padding-top:28px;padding-right:28px;padding-bottom:28px;padding-left:28px"><!-- wp:heading {"level":3} -->
+<h3 class="wp-block-heading">Was können wir für Sie tun?</h3>
+<!-- /wp:heading -->
+
+<!-- wp:jetpack/contact-form {"to":"info@thermopartner.ch","subject":"Neue Anfrage über thermopartner.ch"} -->
+<div class="wp-block-jetpack-contact-form"><!-- wp:jetpack/field-name {"label":"Vor- und Nachname","required":true} /-->
+
+<!-- wp:jetpack/field-email {"label":"E-Mail","required":true} /-->
+
+<!-- wp:jetpack/field-telephone {"label":"Telefonnummer"} /-->
+
+<!-- wp:jetpack/field-text {"label":"Postleitzahl","required":true} /-->
+
+<!-- wp:jetpack/field-select {"label":"Leistung","required":true,"options":["Heizungsreparatur","Heizungswartung","Heizungsservice","Heizungsersatz","Wärmepumpe"],"toggleLabel":"Bitte wählen"} /-->
+
+<!-- wp:jetpack/field-date {"label":"Wunschtermin","dateFormat":"dd/mm/yy"} /-->
+
+<!-- wp:jetpack/field-select {"label":"Liegenschaftsart","required":true,"options":["Einfamilienhaus","Mehrfamilienhaus","Wohnung","Gewerbe","Andere"],"toggleLabel":"Bitte wählen"} /-->
+
+<!-- wp:jetpack/field-textarea {"label":"Ihre Nachricht","required":true} /-->
+
+<!-- wp:button {"tagName":"button","type":"submit","style":{"color":{"background":"#1347ae","text":"#ffffff"},"border":{"radius":"8px"}}} -->
+<div class="wp-block-button"><button type="submit" class="wp-block-button__link has-text-color has-background wp-element-button" style="border-radius:8px;color:#ffffff;background-color:#1347ae">Anfrage senden</button></div>
+<!-- /wp:button --></div>
+<!-- /wp:jetpack/contact-form --></div>
+<!-- /wp:group --></div>
+<!-- /wp:column --></div>
+<!-- /wp:columns --></section>
+<!-- /wp:group -->
